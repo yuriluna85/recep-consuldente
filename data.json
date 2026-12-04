@@ -1,181 +1,163 @@
 [
     {
-        "titulo": "Mega-Sena acumula e prêmio do próximo sorteio é estimado em R$ 130 milhões",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:29",
-        "url": "https://www.acordacidade.com.br/brasil/mega-sena-acumula-e-premio-do-proximo-sorteio-e-estimado-em-r-130-milhoes/",
-        "img": "https://picsum.photos/seed/928/800/400"
-    },
-    {
-        "titulo": "Nota de Pesar – Dr. João Adami",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "09:29",
-        "url": "https://croba.org.br/nota-de-pesar-dr-joao-adami/",
-        "img": "https://picsum.photos/seed/564/800/400"
-    },
-    {
-        "titulo": "Eleição de Delegado-Eleitor do CRO-BA acontece nesta segunda-feira (16)",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "09:29",
-        "url": "https://croba.org.br/eleicao-de-delegado-eleitor-do-cro-ba-acontece-nesta-segunda-feira-16/",
-        "img": "https://picsum.photos/seed/636/800/400"
-    },
-    {
-        "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "09:29",
-        "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
-    },
-    {
-        "titulo": "CFO participa de mobilização em Brasília pelo avanço de propostas sobre o piso salarial da Odon",
+        "titulo": "Capacitação gratuita prepara profissionais da Saúde Bucal para identificar casos de violência c",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "CFO Federal",
-        "data": "09:29",
-        "url": "https://website.cfo.org.br/cfo-participa-de-mobilizacao-em-brasilia-pelo-avanco-de-propostas-sobre-o-piso-salarial-da-odontologia/",
-        "img": "https://picsum.photos/seed/445/800/400"
-    },
-    {
-        "titulo": "Terapeuta ocupacional morta na Bahia relatou conflitos com ex-marido e desejo de terminar relaç",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:29",
-        "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/03/terapeuta-ocupacional-morta-na-bahia-relatou-conflitos-com-ex.ghtml",
-        "img": "https://picsum.photos/seed/352/800/400"
-    },
-    {
-        "titulo": "Polícias Federal, Rodoviária e Penal passam a integrar Ministério da Segurança Pública",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:29",
-        "url": "https://www.acordacidade.com.br/politica/policias-federal-rodoviaria-e-penal-passam-a-integrar-ministerio-da-seguranca-publica/",
-        "img": "https://picsum.photos/seed/970/800/400"
-    },
-    {
-        "titulo": "Dia D contra dengue é realizado em Feira de Santana no sábado",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:29",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/03/dia-d-contra-dengue.ghtml",
-        "img": "https://picsum.photos/seed/17/800/400"
-    },
-    {
-        "titulo": "Assista ao BATV da TV Subaé",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:29",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-        "img": "https://picsum.photos/seed/612/800/400"
-    },
-    {
-        "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "09:29",
-        "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
-    },
-    {
-        "titulo": "Prefeitura de Alagoinhas confirma primeiro caso de Mpox na cidade",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:29",
-        "url": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/03/mpox-em-alagoinhas.ghtml",
-        "img": "https://picsum.photos/seed/524/800/400"
-    },
-    {
-        "titulo": "Atletas baianos disputam etapa nacional de vôlei de praia para surdos no Rio Grande do Sul",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:29",
-        "url": "https://www.acordacidade.com.br/esportes/atletas-baianos-disputam-etapa-nacional-de-volei-de-praia-para-surdos-no-rio-grande-do-sul/",
-        "img": "https://picsum.photos/seed/522/800/400"
-    },
-    {
-        "titulo": "Lula anuncia R$ 3 bilhões em crédito para companhias aéreas e mantém imposto reduzido",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:29",
-        "url": "https://www.jornalfolhadoestado.com/brasil/lula-anuncia-r-3-bilhoes-em-credito-para-companhias-aereas-e-mantem-imposto-reduzido/",
-        "img": "https://picsum.photos/seed/524/800/400"
-    },
-    {
-        "titulo": "Justiça Federal nega pedido de liminar do CFM contra resoluções do CFO sobre Cirurgia Estética ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:29",
-        "url": "https://website.cfo.org.br/justica-federal-nega-pedido-de-liminar-do-cfm-contra-resolucoes-do-cfo-sobre-cirurgia-estetica-orofacial/",
-        "img": "https://picsum.photos/seed/828/800/400"
-    },
-    {
-        "titulo": "RDC ANVISA N°1.002/2025 AGORA COM NORMA COMENTADA",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "09:29",
-        "url": "https://croba.org.br/rdc-anvisa-n1-002-2025-agora-com-norma-comentada/",
-        "img": "https://picsum.photos/seed/284/800/400"
-    },
-    {
-        "titulo": "CFO defende apuração rigorosa de caso em Maringá e reforça compromisso com a segurança em proce",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:29",
-        "url": "https://website.cfo.org.br/cfo-defende-apuracao-rigorosa-de-caso-em-maringa-e-reforca-compromisso-com-a-seguranca-em-procedimentos-esteticos/",
-        "img": "https://picsum.photos/seed/700/800/400"
-    },
-    {
-        "titulo": "Confira as vagas de estágio e empregos para Feira de Santana nesta sexta-feira (4)",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:29",
-        "url": "https://www.acordacidade.com.br/empregos/confira-as-vagas-de-empregos-para-feira-de-santana-e-outras-cidades-2/",
-        "img": "https://picsum.photos/seed/351/800/400"
-    },
-    {
-        "titulo": "O cuidado odontológico também faz parte da atenção integral às pessoas que vivem com HIV",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:29",
-        "url": "https://website.cfo.org.br/o-cuidado-odontologico-tambem-faz-parte-da-atencao-integral-as-pessoas-que-vivem-com-hiv/",
-        "img": "https://picsum.photos/seed/296/800/400"
+        "data": "18:43",
+        "url": "https://website.cfo.org.br/capacitacao-gratuita-prepara-profissionais-da-saude-bucal-para-identificar-casos-de-violencia-contra-mulheres/",
+        "img": "https://picsum.photos/seed/441/800/400"
     },
     {
         "titulo": "RESULTADO ELEIÇÃO DELEGADO-ELEITOR",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "ODONTOLOGIA",
         "fonte": "CRO-BA",
-        "data": "09:29",
+        "data": "18:43",
         "url": "https://croba.org.br/resultado-eleicao-delegado-eleitor/",
-        "img": "https://picsum.photos/seed/746/800/400"
+        "img": "https://picsum.photos/seed/460/800/400"
+    },
+    {
+        "titulo": "Nota de Pesar – Dra. Mila Caroline Euclides da Silva",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:43",
+        "url": "https://croba.org.br/nota-de-pesar-dra-mila-caroline-euclides-da-silva/",
+        "img": "https://picsum.photos/seed/88/800/400"
+    },
+    {
+        "titulo": "Polícia Militar da Bahia define novas regras para provas do TAF em concursos",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:44",
+        "url": "https://www.acordacidade.com.br/empregos/concursos/policia-militar-da-bahia-define-novas-regras-para-provas-do-taf-em-concursos/",
+        "img": "https://picsum.photos/seed/536/800/400"
+    },
+    {
+        "titulo": "Terapeuta ocupacional morta na Bahia relatou conflitos com ex-marido e desejo de terminar relaç",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:44",
+        "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/03/terapeuta-ocupacional-morta-na-bahia-relatou-conflitos-com-ex.ghtml",
+        "img": "https://picsum.photos/seed/731/800/400"
+    },
+    {
+        "titulo": "Nota de Pesar – Dr. João Adami",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:43",
+        "url": "https://croba.org.br/nota-de-pesar-dr-joao-adami/",
+        "img": "https://picsum.photos/seed/400/800/400"
+    },
+    {
+        "titulo": "STF começa a julgar ações que questionam Lei da Dosimetria",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "18:44",
+        "url": "https://www.jornalfolhadoestado.com/politica/stf-comeca-a-julgar-acoes-que-questionam-lei-da-dosimetria/",
+        "img": "https://picsum.photos/seed/678/800/400"
+    },
+    {
+        "titulo": "O cuidado odontológico também faz parte da atenção integral às pessoas que vivem com HIV",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "18:43",
+        "url": "https://website.cfo.org.br/o-cuidado-odontologico-tambem-faz-parte-da-atencao-integral-as-pessoas-que-vivem-com-hiv/",
+        "img": "https://picsum.photos/seed/459/800/400"
+    },
+    {
+        "titulo": "Brasil conhece adversários no Mundial de vôlei masculino de 2027",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "18:44",
+        "url": "https://www.jornalfolhadoestado.com/esportes/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027/",
+        "img": "https://picsum.photos/seed/201/800/400"
+    },
+    {
+        "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "18:43",
+        "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
+    },
+    {
+        "titulo": "Dia Internacional das Pessoas com Deficiência reforça a importância da Odontologia inclusiva e ",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "18:43",
+        "url": "https://website.cfo.org.br/dia-internacional-das-pessoas-com-deficiencia-reforca-a-importancia-da-odontologia-inclusiva-e-do-atendimento-especializado/",
+        "img": "https://picsum.photos/seed/550/800/400"
+    },
+    {
+        "titulo": "Possível emboscada e crime premeditado: o que se sabe sobre a morte de terapeuta ocupacional no",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:44",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/04/o-que-se-sabe-sobre-a-morte-de-terapeuta-ocupacional-na-bahia.ghtml",
+        "img": "https://picsum.photos/seed/992/800/400"
+    },
+    {
+        "titulo": "TotalPass: saiba como solicitar e ativar o benefício",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:43",
+        "url": "https://croba.org.br/totalpass-saiba-como-solicitar-e-ativar-o-beneficio/",
+        "img": "https://picsum.photos/seed/932/800/400"
+    },
+    {
+        "titulo": "Dia D contra dengue é realizado em Feira de Santana no sábado",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:44",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/03/dia-d-contra-dengue.ghtml",
+        "img": "https://picsum.photos/seed/415/800/400"
+    },
+    {
+        "titulo": "RDC ANVISA N°1.002/2025 AGORA COM NORMA COMENTADA",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:43",
+        "url": "https://croba.org.br/rdc-anvisa-n1-002-2025-agora-com-norma-comentada/",
+        "img": "https://picsum.photos/seed/867/800/400"
+    },
+    {
+        "titulo": "Eleição de Delegado-Eleitor do CRO-BA acontece nesta segunda-feira (16)",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:43",
+        "url": "https://croba.org.br/eleicao-de-delegado-eleitor-do-cro-ba-acontece-nesta-segunda-feira-16/",
+        "img": "https://picsum.photos/seed/737/800/400"
+    },
+    {
+        "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "18:43",
+        "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
     },
     {
         "titulo": "Café &#038; Prosa promove reflexão sobre autocuidado na ABO-BA",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "09:29",
+        "data": "18:43",
         "url": "https://abo-ba.org.br/cafe-prosa-promove-reflexao-sobre-autocuidado-na-abo-ba/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/1.png"
     },
@@ -184,143 +166,161 @@
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "09:29",
+        "data": "18:43",
         "url": "https://abo-ba.org.br/sao-joao-da-abo-ba-celebra-tradicao-alegria-e-uniao-da-classe-odontologica/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/2.png"
     },
     {
-        "titulo": "TotalPass: saiba como solicitar e ativar o benefício",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "09:29",
-        "url": "https://croba.org.br/totalpass-saiba-como-solicitar-e-ativar-o-beneficio/",
-        "img": "https://picsum.photos/seed/539/800/400"
-    },
-    {
-        "titulo": "Hospitais de Salvador e do interior da BA recebem mutirão gratuito de detecção do câncer de pel",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:29",
-        "url": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/03/mutirao-gratuito-de-deteccao-do-cancer-de-pele.ghtml",
-        "img": "https://picsum.photos/seed/355/800/400"
-    },
-    {
-        "titulo": "Câmara aprova projeto que torna feriado escolar o Dia do Professor comemorado em 15 de outubro",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:29",
-        "url": "https://www.jornalfolhadoestado.com/politica/camara-aprova-projeto-que-torna-feriado-escolar-o-dia-do-professor-comemorado-em-15-de-outubro/",
-        "img": "https://picsum.photos/seed/856/800/400"
-    },
-    {
-        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
+        "titulo": "CFO participa de mobilização em Brasília pelo avanço de propostas sobre o piso salarial da Odon",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "09:29",
-        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
+        "fonte": "CFO Federal",
+        "data": "18:43",
+        "url": "https://website.cfo.org.br/cfo-participa-de-mobilizacao-em-brasilia-pelo-avanco-de-propostas-sobre-o-piso-salarial-da-odontologia/",
+        "img": "https://picsum.photos/seed/412/800/400"
     },
     {
-        "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
+        "titulo": "Justiça Federal nega pedido de liminar do CFM contra resoluções do CFO sobre Cirurgia Estética ",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "09:29",
-        "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
-    },
-    {
-        "titulo": "PL abre processo para expulsar Ismael Bastos por apoio a adversários",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:29",
-        "url": "https://www.jornalfolhadoestado.com/politica/pl-abre-processo-para-expulsar-ismael-bastos-por-apoio-a-adversarios/",
-        "img": "https://picsum.photos/seed/80/800/400"
-    },
-    {
-        "titulo": "Nota de Pesar – Dra. Mila Caroline Euclides da Silva",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "09:29",
-        "url": "https://croba.org.br/nota-de-pesar-dra-mila-caroline-euclides-da-silva/",
-        "img": "https://picsum.photos/seed/378/800/400"
+        "fonte": "CFO Federal",
+        "data": "18:43",
+        "url": "https://website.cfo.org.br/justica-federal-nega-pedido-de-liminar-do-cfm-contra-resolucoes-do-cfo-sobre-cirurgia-estetica-orofacial/",
+        "img": "https://picsum.photos/seed/512/800/400"
     },
     {
         "titulo": "Condenado por violência doméstica em Minas Gerais é preso na Bahia",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "09:29",
+        "data": "18:44",
         "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/03/condenado-e-preso-na-bahia.ghtml",
-        "img": "https://picsum.photos/seed/159/800/400"
+        "img": "https://picsum.photos/seed/920/800/400"
     },
     {
-        "titulo": "Dia Internacional das Pessoas com Deficiência reforça a importância da Odontologia inclusiva e ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:29",
-        "url": "https://website.cfo.org.br/dia-internacional-das-pessoas-com-deficiencia-reforca-a-importancia-da-odontologia-inclusiva-e-do-atendimento-especializado/",
-        "img": "https://picsum.photos/seed/794/800/400"
+        "titulo": "Assista aos telejornais da TV Subaé",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:44",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
+        "img": "https://picsum.photos/seed/8/800/400"
     },
     {
-        "titulo": "Capacitação gratuita prepara profissionais da Saúde Bucal para identificar casos de violência c",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:29",
-        "url": "https://website.cfo.org.br/capacitacao-gratuita-prepara-profissionais-da-saude-bucal-para-identificar-casos-de-violencia-contra-mulheres/",
-        "img": "https://picsum.photos/seed/279/800/400"
+        "titulo": "Hospitais de Salvador e do interior da BA recebem mutirão gratuito de detecção do câncer de pel",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:44",
+        "url": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/03/mutirao-gratuito-de-deteccao-do-cancer-de-pele.ghtml",
+        "img": "https://picsum.photos/seed/232/800/400"
     },
     {
-        "titulo": "Ponto e Vírgula  04/12",
+        "titulo": "INSS libera benefícios de até R$ 8.475,55 nesta sexta; veja quem recebe",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Folha do Estado",
-        "data": "09:29",
-        "url": "https://www.jornalfolhadoestado.com/blogs/ponto-e-virgula/ponto-e-virgula-04-12/",
-        "img": "https://picsum.photos/seed/223/800/400"
+        "data": "18:44",
+        "url": "https://www.jornalfolhadoestado.com/economia/inss-libera-beneficios-de-ate-r-8-47555-nesta-sexta-veja-quem-recebe/",
+        "img": "https://picsum.photos/seed/593/800/400"
     },
     {
-        "titulo": "Dia D contra dengue é realizado em Feira de Santana no sábado",
+        "titulo": "Quatro homens e três adolescentes são detidos por suspeita de participar de estupro coletivo de",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Folha do Estado",
-        "data": "09:29",
-        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/dia-d-contra-dengue-e-realizado-em-feira-de-santana-no-sabado/",
-        "img": "https://picsum.photos/seed/525/800/400"
+        "data": "18:44",
+        "url": "https://www.jornalfolhadoestado.com/policia/quatro-homens-e-tres-adolescentes-sao-detidos-por-suspeita-de-participar-de-estupro-coletivo-de-adolescentes/",
+        "img": "https://picsum.photos/seed/387/800/400"
     },
     {
-        "titulo": "Justiça dá prazo para Prefeitura liberar verba de R$ 40 mil para cozinha comunitária da Urbis",
+        "titulo": "Morre Jaqueline San Galo, prima feirense da cantora Ivete Sangalo",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "09:29",
-        "url": "https://www.acordacidade.com.br/dilton-e-feito/justica-da-prazo-para-prefeitura-liberar-verba-de-r-40-mil-para-cozinha-comunitaria-da-urbis/",
-        "img": "https://picsum.photos/seed/312/800/400"
+        "data": "18:44",
+        "url": "https://www.acordacidade.com.br/bahia/morre-jaqueline-san-galo-prima-da-cantora-ivete-sangalo/",
+        "img": "https://picsum.photos/seed/715/800/400"
     },
     {
-        "titulo": "Justiça determina pagamento de verba de subvenção para Associação da Urbis",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:29",
-        "url": "https://www.jornalfolhadoestado.com/politica/justica-determina-pagamento-de-verba-de-subvencao-para-associacao-da-urbis/",
-        "img": "https://picsum.photos/seed/408/800/400"
-    },
-    {
-        "titulo": "Caravana de Natal da Coca-Cola reúne famílias e encanta crianças em Feira de Santana",
+        "titulo": "Brasil registra menor índice de pobreza desde 2012, aponta IBGE",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "09:29",
-        "url": "https://www.acordacidade.com.br/feira-de-santana/caravana-de-natal-da-coca-cola-reune-familias-e-encanta-criancas-em-feira-de-santana/",
-        "img": "https://picsum.photos/seed/268/800/400"
+        "data": "18:44",
+        "url": "https://www.acordacidade.com.br/brasil/brasil-registra-menor-indice-de-pobreza-desde-2012-aponta-ibge/",
+        "img": "https://picsum.photos/seed/800/800/400"
+    },
+    {
+        "titulo": "Corpo de terapeuta ocupacional desaparecida é achado com marcas de queimaduras",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "18:44",
+        "url": "https://www.jornalfolhadoestado.com/policia/corpo-de-terapeuta-ocupacional-desaparecida-e-achado-com-marcas-de-queimaduras/",
+        "img": "https://picsum.photos/seed/713/800/400"
+    },
+    {
+        "titulo": "Campanha Natal Feliz chega à 17ª edição em Feira de Santana; saiba como adotar cartinhas",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:44",
+        "url": "https://www.acordacidade.com.br/feira-de-santana/campanha-natal-feliz-chega-a-17a-edicao-em-feira-de-santana-saiba-como-adotar-cartinhas/",
+        "img": "https://picsum.photos/seed/97/800/400"
+    },
+    {
+        "titulo": "Entidades alertam que redução de penas por atos golpistas pode enfraquecer defesa da democracia",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:44",
+        "url": "https://www.acordacidade.com.br/justica/entidades-alertam-que-reducao-de-penas-por-atos-golpistas-pode-enfraquecer-defesa-da-democracia/",
+        "img": "https://picsum.photos/seed/974/800/400"
+    },
+    {
+        "titulo": "Golpes virtuais vão além das vítimas e causam impacto bilionário na economia brasileira",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:44",
+        "url": "https://www.acordacidade.com.br/economia/golpes-virtuais-vao-alem-das-vitimas-e-causam-impacto-bilionario-na-economia-brasileira/",
+        "img": "https://picsum.photos/seed/238/800/400"
+    },
+    {
+        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "18:43",
+        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
+    },
+    {
+        "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "18:43",
+        "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
+    },
+    {
+        "titulo": "Saem regras do fim da escala 6&#215;1 para telemarketing, petroleiros e outros",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "18:44",
+        "url": "https://www.jornalfolhadoestado.com/politica/saem-regras-do-fim-da-escala-6x1-para-telemarketing-petroleiros-e-outros/",
+        "img": "https://picsum.photos/seed/877/800/400"
+    },
+    {
+        "titulo": "CFO defende apuração rigorosa de caso em Maringá e reforça compromisso com a segurança em proce",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "18:43",
+        "url": "https://website.cfo.org.br/cfo-defende-apuracao-rigorosa-de-caso-em-maringa-e-reforca-compromisso-com-a-seguranca-em-procedimentos-esteticos/",
+        "img": "https://picsum.photos/seed/467/800/400"
     }
 ]
