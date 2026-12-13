@@ -1,227 +1,164 @@
 [
     {
-        "titulo": "RESULTADO ELEIÇÃO DELEGADO-ELEITOR",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "12:08",
-        "url": "https://croba.org.br/resultado-eleicao-delegado-eleitor/",
-        "img": "https://picsum.photos/seed/451/800/400"
-    },
-    {
-        "titulo": "CRO-BA e Vigilância Sanitária dialogam sobre a RDC Anvisa nº 1002/2025",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "12:08",
-        "url": "https://croba.org.br/cro-ba-e-vigilancia-sanitaria-dialogam-sobre-a-rdc-anvisa-no-1002-2025/",
-        "img": "https://picsum.photos/seed/56/800/400"
-    },
-    {
-        "titulo": "Vanessa da Mata leva multidão à Praça Padre Ovídio na segunda noite do Natal Encantado",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "12:08",
-        "url": "https://www.jornalfolhadoestado.com/cultura/vanessa-da-mata-leva-multidao-a-praca-padre-ovidio-na-segunda-noite-do-natal-encantado/",
-        "img": "https://picsum.photos/seed/642/800/400"
-    },
-    {
-        "titulo": "Estudantes da rede estadual apresentam projetos artísticos e científicos no Encontro Estudantil",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "12:08",
-        "url": "https://www.acordacidade.com.br/educacao/estudantes-da-rede-estadual-apresentam-projetos-artisticos-e-cientificos-no-encontro-estudantil-2026-em-feira-de-santana/",
-        "img": "https://picsum.photos/seed/620/800/400"
-    },
-    {
-        "titulo": "Nota de Pesar – Dr. João Adami",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "12:08",
-        "url": "https://croba.org.br/nota-de-pesar-dr-joao-adami/",
-        "img": "https://picsum.photos/seed/899/800/400"
-    },
-    {
-        "titulo": "CFO e Conselhos Regionais pedem à Justiça prorrogação do prazo para adequação à RDC da Anvisa",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "12:08",
-        "url": "https://website.cfo.org.br/cfo-e-conselhos-regionais-pedem-a-justica-prorrogacao-do-prazo-para-adequacao-a-rdc-da-anvisa/",
-        "img": "https://picsum.photos/seed/551/800/400"
-    },
-    {
-        "titulo": "Distrito de Matinha, em Feira de Santana, recebe espetáculo “O Natal no Quilombo”",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "12:08",
-        "url": "https://www.acordacidade.com.br/agenda-cultural/distrito-de-matinha-em-feira-de-santana-recebe-espetaculo-o-natal-no-quilombo/",
-        "img": "https://picsum.photos/seed/822/800/400"
-    },
-    {
-        "titulo": "Censo revela que presença de negros na pós-graduação é de 35%; brancos são maioria",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "12:08",
-        "url": "https://www.acordacidade.com.br/educacao/censo-revela-que-presenca-de-negros-na-pos-graduacao-e-de-35-brancos-sao-maioria/",
-        "img": "https://picsum.photos/seed/93/800/400"
-    },
-    {
-        "titulo": "Assista aos telejornais da TV Subaé",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "12:08",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-        "img": "https://picsum.photos/seed/662/800/400"
-    },
-    {
-        "titulo": "Ponto e Vírgula  12/12",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "12:08",
-        "url": "https://www.jornalfolhadoestado.com/blogs/ponto-e-virgula/ponto-e-virgula-12-12/",
-        "img": "https://picsum.photos/seed/544/800/400"
-    },
-    {
-        "titulo": "Integração entre câmeras particulares e da SSP resulta na prisão de mais três foragidos da Just",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "12:08",
-        "url": "https://www.acordacidade.com.br/policia/integracao-entre-cameras-particulares-e-da-ssp-resulta-na-prisao-de-mais-tres-foragidos-da-justica-na-bahia/",
-        "img": "https://picsum.photos/seed/842/800/400"
-    },
-    {
         "titulo": "Café &#038; Prosa promove reflexão sobre autocuidado na ABO-BA",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "12:08",
+        "data": "05:01",
         "url": "https://abo-ba.org.br/cafe-prosa-promove-reflexao-sobre-autocuidado-na-abo-ba/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/1.png"
     },
     {
-        "titulo": "Operação cumpre 11 mandados de prisão contra investigados por homicídios, tráfico de drogas e r",
+        "titulo": "Jovem atacada a facadas e queimada pelo ex-companheiro da mãe morre no hospital em Feira de San",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "12:08",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/operacao-prende-suspeitos.ghtml",
-        "img": "https://picsum.photos/seed/178/800/400"
+        "data": "05:02",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/12/jovem-atacada-a-facadas-e-queimada-pelo-ex-companheiro-da-mae-morre-no-hospital-em-feira-de-santana.ghtml",
+        "img": "https://picsum.photos/seed/127/800/400"
     },
     {
-        "titulo": "Conselho Federal de Odontologia participa de solenidade pelos 31 anos da Academia de Odontologi",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "12:08",
-        "url": "https://website.cfo.org.br/conselho-federal-de-odontologia-participa-de-solenidade-pelos-31-anos-da-academia-de-odontologia-do-estado-do-rio-de-janeiro/",
-        "img": "https://picsum.photos/seed/67/800/400"
-    },
-    {
-        "titulo": "Estudantes do Portal do Sertão apresentam projetos artísticos e científicos no Encontro Estudan",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "12:08",
-        "url": "https://www.jornalfolhadoestado.com/educacao/estudantes-do-portal-do-sertao-apresentam-projetos-artisticos-e-cientificos-no-encontro-estudantil-2026-em-feira-de-santana/",
-        "img": "https://picsum.photos/seed/443/800/400"
-    },
-    {
-        "titulo": "Operação conjunta fiscaliza transporte de produtos perigosos nas rodovias da Bahia",
+        "titulo": "Suspeito de matar menino de 11 anos na véspera do aniversário morre em confronto com a PM",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "12:08",
-        "url": "https://www.acordacidade.com.br/bahia/operacao-conjunta-fiscaliza-transporte-de-produtos-perigosos-nas-rodovias-da-bahia/",
-        "img": "https://picsum.photos/seed/467/800/400"
+        "data": "05:01",
+        "url": "https://www.acordacidade.com.br/policia/suspeito-de-matar-menino-de-11-anos-na-vespera-do-aniversario-morre-em-confronto-com-a-pm-no-sul-da-bahia/",
+        "img": "https://picsum.photos/seed/254/800/400"
     },
     {
-        "titulo": "ABA e UFOB reúnem em Barreiras nove universidades federais de diferentesestados para fortalecer",
+        "titulo": "Dois novos radares vão entrar em operação em Feira de Santana",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Folha do Estado",
-        "data": "12:08",
-        "url": "https://www.jornalfolhadoestado.com/educacao/aba-e-ufob-reunem-em-barreiras-nove-universidades-federais-de-diferentesestados-para-fortalecer-pesquisa-e-inovacao/",
-        "img": "https://picsum.photos/seed/717/800/400"
+        "data": "05:02",
+        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/dois-novos-radares-vao-entrar-em-operacao-em-feira-de-santana/",
+        "img": "https://picsum.photos/seed/329/800/400"
     },
     {
-        "titulo": "CNPJ para pessoa física: o que muda para cirurgiões-dentistas a partir de 2027?",
+        "titulo": "Agronegócio baiano cresce 7,1% no terceiro trimestre de 2026",
         "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "12:08",
-        "url": "https://website.cfo.org.br/cnpj-para-pessoa-fisica-o-que-muda-para-cirurgioes-dentistas-a-partir-de-2027/",
-        "img": "https://picsum.photos/seed/134/800/400"
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "05:02",
+        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/agronegocio-baiano-cresce-71-no-terceiro-trimestre-de-2026/",
+        "img": "https://picsum.photos/seed/339/800/400"
     },
     {
         "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "12:08",
+        "data": "05:01",
         "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
     },
     {
-        "titulo": "Casal morre após carretas baterem de frente na BR-242, na Bahia",
-        "resumo": "Atualização via Radar Consuldente.",
+        "titulo": "Contribuintes inscritos na dívida ativa têm até 18 de dezembro para aderir a edital de transaçã",
+        "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "12:08",
-        "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/acidente-na-ba.ghtml",
-        "img": "https://picsum.photos/seed/981/800/400"
+        "fonte": "Acorda Cidade",
+        "data": "05:01",
+        "url": "https://www.acordacidade.com.br/bahia/contribuintes-inscritos-na-divida-ativa-tem-ate-18-de-dezembro-para-aderir-a-edital-de-transacao-tributaria/",
+        "img": "https://picsum.photos/seed/329/800/400"
     },
     {
-        "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
+        "titulo": "Compras de Natal de última hora exigem atenção contra golpes; veja como se proteger",
         "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "12:08",
-        "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "05:01",
+        "url": "https://www.acordacidade.com.br/brasil/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-veja-como-se-proteger/",
+        "img": "https://picsum.photos/seed/636/800/400"
     },
     {
-        "titulo": "Presidente do CFO participa de sessão solene pelos 75 anos da regulamentação da profissão de ec",
+        "titulo": "Colisão entre dois carros deixa quatro pessoas feridas na BR-324, na Bahia",
         "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "12:08",
-        "url": "https://website.cfo.org.br/presidente-do-cfo-participa-de-sessao-solene-pelos-75-anos-da-regulamentacao-da-profissao-de-economista/",
-        "img": "https://picsum.photos/seed/634/800/400"
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "05:02",
+        "url": "https://www.jornalfolhadoestado.com/policia/colisao-entre-dois-carros-deixa-quatro-pessoas-feridas-na-br-324-na-bahia/",
+        "img": "https://picsum.photos/seed/959/800/400"
     },
     {
         "titulo": "Rede Bahia realiza Dia D da campanha Natal do Bem em Salvador e cidades do interior",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "12:08",
+        "data": "05:02",
         "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/campanha-natal-do-bem.ghtml",
-        "img": "https://picsum.photos/seed/656/800/400"
+        "img": "https://picsum.photos/seed/789/800/400"
     },
     {
-        "titulo": "5ª edição do “Deu Samba” recebe cantora carioca Emiliah em São Gonçalo dos Campos neste sábado ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "12:08",
-        "url": "https://www.jornalfolhadoestado.com/eventos-culturais/5a-edicao-do-deu-samba-recebe-cantora-carioca-emiliah-em-sao-goncalo-dos-campos-neste-sabado-12/",
-        "img": "https://picsum.photos/seed/616/800/400"
-    },
-    {
-        "titulo": "RDC ANVISA N°1.002/2025 AGORA COM NORMA COMENTADA",
+        "titulo": "RESULTADO ELEIÇÃO DELEGADO-ELEITOR",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "ODONTOLOGIA",
         "fonte": "CRO-BA",
-        "data": "12:08",
-        "url": "https://croba.org.br/rdc-anvisa-n1-002-2025-agora-com-norma-comentada/",
+        "data": "05:01",
+        "url": "https://croba.org.br/resultado-eleicao-delegado-eleitor/",
+        "img": "https://picsum.photos/seed/349/800/400"
+    },
+    {
+        "titulo": "Assista aos telejornais da TV Subaé",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "05:02",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
+        "img": "https://picsum.photos/seed/664/800/400"
+    },
+    {
+        "titulo": "Palmeiras é eliminado pelo Mamelodi nos pênaltis na Copa Intercontinental",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "05:02",
+        "url": "https://www.jornalfolhadoestado.com/esportes/palmeiras-e-eliminado-pelo-mamelodi-nos-penaltis-na-copa-intercontinental/",
+        "img": "https://picsum.photos/seed/354/800/400"
+    },
+    {
+        "titulo": "Palmeiras se despede da Copa Intercontinental após derrota para o Mamelodi Sundowns",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "05:01",
+        "url": "https://www.acordacidade.com.br/esportes/palmeiras-se-despede-da-copa-intercontinental-apos-derrota-para-o-mamelodi-sundowns/",
+        "img": "https://picsum.photos/seed/185/800/400"
+    },
+    {
+        "titulo": "Itabuna recebe edição do EBAT com foco na atualização de ASBs e TSBs sobre a RDC 1002/2025",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "05:01",
+        "url": "https://croba.org.br/itabuna-recebe-edicao-do-ebat-com-foco-na-atualizacao-de-asbs-e-tsbs-sobre-a-rdc-1002-2025/",
+        "img": "https://picsum.photos/seed/119/800/400"
+    },
+    {
+        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "05:01",
+        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
+    },
+    {
+        "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "05:01",
+        "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
+    },
+    {
+        "titulo": "Colisão entre dois carros deixa quatro pessoas feridas na BR-324, na Bahia",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "05:02",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/12/acidente-deixa-quatro-pessoas-feridas-na-br-324-na-bahia.ghtml",
         "img": "https://picsum.photos/seed/779/800/400"
     },
     {
@@ -229,98 +166,161 @@
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "CFO Federal",
-        "data": "12:08",
+        "data": "05:01",
         "url": "https://website.cfo.org.br/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-para-fins-de-tributacao/",
-        "img": "https://picsum.photos/seed/20/800/400"
+        "img": "https://picsum.photos/seed/794/800/400"
     },
     {
-        "titulo": "Itabuna recebe edição do EBAT com foco na atualização de ASBs e TSBs sobre a RDC 1002/2025",
+        "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "05:01",
+        "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
+    },
+    {
+        "titulo": "RDC ANVISA N°1.002/2025 AGORA COM NORMA COMENTADA",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "ODONTOLOGIA",
         "fonte": "CRO-BA",
-        "data": "12:08",
-        "url": "https://croba.org.br/itabuna-recebe-edicao-do-ebat-com-foco-na-atualizacao-de-asbs-e-tsbs-sobre-a-rdc-1002-2025/",
-        "img": "https://picsum.photos/seed/733/800/400"
+        "data": "05:01",
+        "url": "https://croba.org.br/rdc-anvisa-n1-002-2025-agora-com-norma-comentada/",
+        "img": "https://picsum.photos/seed/167/800/400"
     },
     {
-        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "12:08",
-        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
-    },
-    {
-        "titulo": "Nota oficial: CFO manifesta pesar e reforça a importância da segurança nos procedimentos com to",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "12:08",
-        "url": "https://website.cfo.org.br/nota-oficial-cfo-manifesta-pesar-e-reforca-a-importancia-da-seguranca-nos-procedimentos-com-toxina-botulinica/",
-        "img": "https://picsum.photos/seed/651/800/400"
-    },
-    {
-        "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "12:08",
-        "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
-    },
-    {
-        "titulo": "Operação prende dois homens suspeitos de tráfico de drogas na BA; dupla monitorava ruas para es",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "12:08",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/operacao-prende-dois-homens-na-ba.ghtml",
-        "img": "https://picsum.photos/seed/684/800/400"
-    },
-    {
-        "titulo": "Suspeito de homicídio em SP é preso no Aeroporto de Salvador após desembarque",
+        "titulo": "Dois homens morrem em ação contra grupo ligado ao tráfico que expulsou moradores na zona rural ",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "12:08",
-        "url": "https://www.acordacidade.com.br/policia/suspeito-de-homicidio-em-sp-e-preso-no-aeroporto-de-salvador-apos-desembarque/",
-        "img": "https://picsum.photos/seed/119/800/400"
+        "data": "05:01",
+        "url": "https://www.acordacidade.com.br/policia/dois-homens-morrem-em-acao-contra-grupo-ligado-ao-trafico-que-expulsou-moradores-na-zona-rural-de-coite/",
+        "img": "https://picsum.photos/seed/425/800/400"
     },
     {
         "titulo": "EBAT leva atualização sobre a RDC 1002/2025 a ASBs e TSBs em Ilhéus",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "ODONTOLOGIA",
         "fonte": "CRO-BA",
-        "data": "12:08",
+        "data": "05:01",
         "url": "https://croba.org.br/ebat-leva-atualizacao-sobre-a-rdc-1002-2025-a-asbs-e-tsbs-em-ilheus/",
-        "img": "https://picsum.photos/seed/557/800/400"
+        "img": "https://picsum.photos/seed/42/800/400"
     },
     {
-        "titulo": "Ação oferece serviços de saúde em Feira de Santana; saiba como participar",
-        "resumo": "Atualização via Radar Consuldente.",
+        "titulo": "Laudos revelam fungos, bactérias e adulteração em &#8220;mounjaro paraguaio&#8221;",
+        "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "12:08",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/servicos-de-saude-em-feira-de-santana.ghtml",
-        "img": "https://picsum.photos/seed/862/800/400"
+        "fonte": "Folha do Estado",
+        "data": "05:02",
+        "url": "https://www.jornalfolhadoestado.com/saude/laudos-revelam-fungos-bacterias-e-adulteracao-em-mounjaro-paraguaio/",
+        "img": "https://picsum.photos/seed/406/800/400"
+    },
+    {
+        "titulo": "CNPJ para pessoa física: o que muda para cirurgiões-dentistas a partir de 2027?",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "05:01",
+        "url": "https://website.cfo.org.br/cnpj-para-pessoa-fisica-o-que-muda-para-cirurgioes-dentistas-a-partir-de-2027/",
+        "img": "https://picsum.photos/seed/554/800/400"
+    },
+    {
+        "titulo": "Conselho Federal de Odontologia participa de solenidade pelos 31 anos da Academia de Odontologi",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "05:01",
+        "url": "https://website.cfo.org.br/conselho-federal-de-odontologia-participa-de-solenidade-pelos-31-anos-da-academia-de-odontologia-do-estado-do-rio-de-janeiro/",
+        "img": "https://picsum.photos/seed/472/800/400"
+    },
+    {
+        "titulo": "Flu de Feira vence o Vitória em primeiro amistoso da pré-temporada",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "05:02",
+        "url": "https://www.jornalfolhadoestado.com/esportes/flu-de-feira-vence-o-vitoria-em-primeiro-amistoso-da-pre-temporada/",
+        "img": "https://picsum.photos/seed/751/800/400"
+    },
+    {
+        "titulo": "CRO-BA e Vigilância Sanitária dialogam sobre a RDC Anvisa nº 1002/2025",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "05:01",
+        "url": "https://croba.org.br/cro-ba-e-vigilancia-sanitaria-dialogam-sobre-a-rdc-anvisa-no-1002-2025/",
+        "img": "https://picsum.photos/seed/465/800/400"
+    },
+    {
+        "titulo": "Presidente do CFO participa de sessão solene pelos 75 anos da regulamentação da profissão de ec",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "05:01",
+        "url": "https://website.cfo.org.br/presidente-do-cfo-participa-de-sessao-solene-pelos-75-anos-da-regulamentacao-da-profissao-de-economista/",
+        "img": "https://picsum.photos/seed/326/800/400"
     },
     {
         "titulo": "São João da ABO-BA celebra tradição, alegria e união da classe odontológica",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "12:08",
+        "data": "05:01",
         "url": "https://abo-ba.org.br/sao-joao-da-abo-ba-celebra-tradicao-alegria-e-uniao-da-classe-odontologica/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/2.png"
     },
     {
-        "titulo": "Copa do Brasil 2027: CBF sorteia confrontos da primeira fase; Jequié e Porto representam a Bahi",
+        "titulo": "CFO e Conselhos Regionais pedem à Justiça prorrogação do prazo para adequação à RDC da Anvisa",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "05:01",
+        "url": "https://website.cfo.org.br/cfo-e-conselhos-regionais-pedem-a-justica-prorrogacao-do-prazo-para-adequacao-a-rdc-da-anvisa/",
+        "img": "https://picsum.photos/seed/390/800/400"
+    },
+    {
+        "titulo": "Casal morre após carretas baterem de frente na BR-242, na Bahia",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "05:02",
+        "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/acidente-na-ba.ghtml",
+        "img": "https://picsum.photos/seed/560/800/400"
+    },
+    {
+        "titulo": "Nota oficial: CFO manifesta pesar e reforça a importância da segurança nos procedimentos com to",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "05:01",
+        "url": "https://website.cfo.org.br/nota-oficial-cfo-manifesta-pesar-e-reforca-a-importancia-da-seguranca-nos-procedimentos-com-toxina-botulinica/",
+        "img": "https://picsum.photos/seed/722/800/400"
+    },
+    {
+        "titulo": "Colisão entre carretas deixa dois jovens mortos em rodovia da Chapada Diamantina",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "12:08",
-        "url": "https://www.jornalfolhadoestado.com/esportes/copa-do-brasil-2027-cbf-sorteia-confrontos-da-primeira-fase-jequie-e-porto-representam-a-bahia/",
-        "img": "https://picsum.photos/seed/740/800/400"
+        "fonte": "Acorda Cidade",
+        "data": "05:01",
+        "url": "https://www.acordacidade.com.br/bahia/colisao-entre-carretas-deixa-dois-jovens-mortos-em-rodovia-da-chapada-diamantina/",
+        "img": "https://picsum.photos/seed/373/800/400"
+    },
+    {
+        "titulo": "Dois novos radares vão entrar em operação em Feira de Santana; veja trechos",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "05:02",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/12/radares-em-feira-de-santana-veja-trechos.ghtml",
+        "img": "https://picsum.photos/seed/15/800/400"
+    },
+    {
+        "titulo": "Nota de Pesar – Dr. João Adami",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "05:01",
+        "url": "https://croba.org.br/nota-de-pesar-dr-joao-adami/",
+        "img": "https://picsum.photos/seed/438/800/400"
     }
 ]
