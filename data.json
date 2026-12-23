@@ -1,326 +1,326 @@
 [
     {
-        "titulo": "IF Baiano abre inscrições para mestrado gratuito em Ciências Ambientais no interior da Bahia",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "11:10",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/22/vagas-interior-da-bahia.ghtml",
-        "img": "https://picsum.photos/seed/742/800/400"
-    },
-    {
-        "titulo": "São João da ABO-BA celebra tradição, alegria e união da classe odontológica",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "11:10",
-        "url": "https://abo-ba.org.br/sao-joao-da-abo-ba-celebra-tradicao-alegria-e-uniao-da-classe-odontologica/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/2.png"
-    },
-    {
         "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas para fins de tributação",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "CFO Federal",
-        "data": "11:09",
+        "data": "18:40",
         "url": "https://website.cfo.org.br/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-para-fins-de-tributacao/",
-        "img": "https://picsum.photos/seed/762/800/400"
+        "img": "https://picsum.photos/seed/457/800/400"
     },
     {
-        "titulo": "CFO amplia prazo para cirurgiões-dentistas solicitarem habilitações em Sedação por experiência ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "11:09",
-        "url": "https://website.cfo.org.br/cfo-amplia-prazo-para-cirurgioes-dentistas-solicitarem-habilitacoes-em-sedacao-por-experiencia-profissional/",
-        "img": "https://picsum.photos/seed/865/800/400"
-    },
-    {
-        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "11:09",
-        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
-    },
-    {
-        "titulo": "EBAT leva atualização sobre a RDC 1002/2025 a ASBs e TSBs em Ilhéus",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "11:09",
-        "url": "https://croba.org.br/ebat-leva-atualizacao-sobre-a-rdc-1002-2025-a-asbs-e-tsbs-em-ilheus/",
-        "img": "https://picsum.photos/seed/917/800/400"
-    },
-    {
-        "titulo": " Baiano Davi Costa fatura cinturão do LFA em Las Vegas e entra no radar do UFC",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "11:10",
-        "url": "https://www.jornalfolhadoestado.com/esportes/baiano-davi-costa-fatura-cinturao-do-lfa-em-las-vegas-e-entra-no-radar-do-ufc/",
-        "img": "https://picsum.photos/seed/269/800/400"
-    },
-    {
-        "titulo": "Chefe de organização criminosa que movimentou R$ 1 bilhão com tráfico internacional de drogas é",
+        "titulo": "Assista aos telejornais da TV Subaé ",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "11:10",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/23/suspeito-de-trafico-internacional-de-drogas-e-preso-na-bahia.ghtml",
-        "img": "https://picsum.photos/seed/385/800/400"
+        "data": "18:40",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
+        "img": "https://picsum.photos/seed/569/800/400"
     },
     {
-        "titulo": "Itabuna recebe edição do EBAT com foco na atualização de ASBs e TSBs sobre a RDC 1002/2025",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "11:09",
-        "url": "https://croba.org.br/itabuna-recebe-edicao-do-ebat-com-foco-na-atualizacao-de-asbs-e-tsbs-sobre-a-rdc-1002-2025/",
-        "img": "https://picsum.photos/seed/328/800/400"
-    },
-    {
-        "titulo": "Polícia Militar apreende drogas e 11 celulares em condomínio no bairro Tomba, em Feira de Santa",
+        "titulo": "Polícia Federal passa a realizar emissão de passaportes e atendimento a estrangeiros em Feira",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Folha do Estado",
-        "data": "11:10",
-        "url": "https://www.jornalfolhadoestado.com/policia/policia-militar-apreende-drogas-e-11-celulares-em-condominio-no-bairro-tomba-em-feira-de-santana/",
-        "img": "https://picsum.photos/seed/889/800/400"
-    },
-    {
-        "titulo": "Feira confirma oito casos de Mpox e realiza capacitação nesta 4ª para profissionais das redes p",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "11:10",
-        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/feira-confirma-oito-casos-de-mpox-e-realiza-capacitacao-nesta-4a-para-profissionais-das-redes-publica-e-privada-de-saude/",
-        "img": "https://picsum.photos/seed/799/800/400"
-    },
-    {
-        "titulo": "CNPJ para pessoa física: o que muda para cirurgiões-dentistas a partir de 2027?",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "11:09",
-        "url": "https://website.cfo.org.br/cnpj-para-pessoa-fisica-o-que-muda-para-cirurgioes-dentistas-a-partir-de-2027/",
-        "img": "https://picsum.photos/seed/657/800/400"
-    },
-    {
-        "titulo": "Banco Central informa vazamento de mais de 470 mil chaves Pix da Neon",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "11:10",
-        "url": "https://www.acordacidade.com.br/brasil/banco-central-informa-vazamento-de-mais-de-470-mil-chaves-pix-da-neon/",
-        "img": "https://picsum.photos/seed/908/800/400"
-    },
-    {
-        "titulo": "RDC ANVISA N°1.002/2025 AGORA COM NORMA COMENTADA",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "11:09",
-        "url": "https://croba.org.br/rdc-anvisa-n1-002-2025-agora-com-norma-comentada/",
-        "img": "https://picsum.photos/seed/577/800/400"
-    },
-    {
-        "titulo": "Caminhão tomba e interdita totalmente pista da BR-324 em Simões Filho",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "11:10",
-        "url": "https://www.acordacidade.com.br/feira-de-santana/acidentes/caminhao-tomba-e-interdita-totalmente-pista-da-br-324-em-simoes-filho/",
-        "img": "https://picsum.photos/seed/322/800/400"
-    },
-    {
-        "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "11:10",
-        "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
-    },
-    {
-        "titulo": "Justiça Federal suspende exigências estruturais da RDC nº 1.002/2025 da Anvisa",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "11:09",
-        "url": "https://website.cfo.org.br/justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
-        "img": "https://picsum.photos/seed/460/800/400"
-    },
-    {
-        "titulo": "Flagrante com 119 kg de drogas em shopping de Salvador desencadeou investigação de operação com",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "11:10",
-        "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/22/investigacao-operacao-com-presos-operacao-macula.ghtml",
-        "img": "https://picsum.photos/seed/214/800/400"
-    },
-    {
-        "titulo": "Líder de organização criminosa investigada por tráfico internacional de cocaína é preso em Feir",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "11:10",
-        "url": "https://www.jornalfolhadoestado.com/policia/suspeito-de-movimentar-r-1-bilhao-com-trafico-e-preso-na-bahia/",
-        "img": "https://picsum.photos/seed/85/800/400"
-    },
-    {
-        "titulo": "Operação Fim de Ano: Anac fiscaliza 19 aeroportos contra atrasos",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "11:10",
-        "url": "https://www.acordacidade.com.br/brasil/operacao-fim-de-ano-anac-fiscaliza-19-aeroportos-contra-atrasos/",
-        "img": "https://picsum.photos/seed/779/800/400"
-    },
-    {
-        "titulo": "Anuidade 2027 já está disponível para cirurgiões-dentistas e demais profissionais da Odontologi",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "11:09",
-        "url": "https://website.cfo.org.br/anuidade-2027-ja-esta-disponivel-para-cirurgioes-dentistas-e-demais-profissionais-da-odontologia/",
-        "img": "https://picsum.photos/seed/374/800/400"
+        "data": "18:40",
+        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/policia-federal-passa-a-realizar-emissao-de-passaportes-e-atendimento-a-estrangeiros-em-feira/",
+        "img": "https://picsum.photos/seed/649/800/400"
     },
     {
         "titulo": "Boca seca, refluxo e desgaste dentário: entenda os possíveis efeitos das canetas emagrecedoras ",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "CFO Federal",
-        "data": "11:09",
+        "data": "18:40",
         "url": "https://website.cfo.org.br/boca-seca-refluxo-e-desgaste-dentario-entenda-os-possiveis-efeitos-das-canetas-emagrecedoras-na-saude-bucal/",
-        "img": "https://picsum.photos/seed/466/800/400"
+        "img": "https://picsum.photos/seed/813/800/400"
     },
     {
-        "titulo": "Ponto e Vírgula  23/12",
+        "titulo": "Segunda maior cidade da Bahia confirma mais três casos de mpox e chega a oito registros",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:40",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/23/casos-de-mpox-na-bahia.ghtml",
+        "img": "https://picsum.photos/seed/499/800/400"
+    },
+    {
+        "titulo": "Feirense anuncia Cristiano Encarnação como técnico para a Série B do Baiano 2027",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Folha do Estado",
-        "data": "11:10",
-        "url": "https://www.jornalfolhadoestado.com/blogs/ponto-e-virgula/ponto-e-virgula-23-12/",
-        "img": "https://picsum.photos/seed/39/800/400"
+        "data": "18:40",
+        "url": "https://www.jornalfolhadoestado.com/esportes/feirense-anuncia-cristiano-encarnacao-como-tecnico-para-a-serie-b-do-baiano-2027/",
+        "img": "https://picsum.photos/seed/600/800/400"
     },
     {
-        "titulo": "RDC Nº 1.002/2025 – Justiça Federal suspende exigências estruturais da rdc nº 1.002/2025 da ANV",
-        "resumo": "Atualização via Radar Consuldente.",
+        "titulo": "Anuidade 2027 já está disponível para cirurgiões-dentistas e demais profissionais da Odontologi",
+        "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
-        "fonte": "CRO-BA",
-        "data": "11:09",
-        "url": "https://croba.org.br/rdc-no-1-002-2025-justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
-        "img": "https://picsum.photos/seed/346/800/400"
+        "fonte": "CFO Federal",
+        "data": "18:40",
+        "url": "https://website.cfo.org.br/anuidade-2027-ja-esta-disponivel-para-cirurgioes-dentistas-e-demais-profissionais-da-odontologia/",
+        "img": "https://picsum.photos/seed/2/800/400"
+    },
+    {
+        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "18:40",
+        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
+    },
+    {
+        "titulo": "Justiça Federal suspende exigências estruturais da RDC nº 1.002/2025 da Anvisa",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "18:40",
+        "url": "https://website.cfo.org.br/justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
+        "img": "https://picsum.photos/seed/239/800/400"
     },
     {
         "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "11:10",
+        "data": "18:40",
         "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
     },
     {
-        "titulo": "Líder de organização criminosa é preso em Feira de Santana; suspeito enviava toneladas de cocaí",
+        "titulo": "Bahia recebe 1.000 vacinas contra mpox; Ministério solicita mais 127 mil frascos",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "11:10",
-        "url": "https://www.acordacidade.com.br/policia/lider-de-organizacao-criminosa-e-preso-em-feira-de-santana-durante-operacao-anansi/",
-        "img": "https://picsum.photos/seed/641/800/400"
+        "fonte": "Folha do Estado",
+        "data": "18:40",
+        "url": "https://www.jornalfolhadoestado.com/saude/bahia-recebe-1-000-vacinas-contra-mpox-ministerio-solicita-mais-127-mil-frascos/",
+        "img": "https://picsum.photos/seed/210/800/400"
     },
     {
         "titulo": "Café &#038; Prosa promove reflexão sobre autocuidado na ABO-BA",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "11:10",
+        "data": "18:40",
         "url": "https://abo-ba.org.br/cafe-prosa-promove-reflexao-sobre-autocuidado-na-abo-ba/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/1.png"
     },
     {
-        "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "11:09",
-        "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
-    },
-    {
-        "titulo": "Jerônimo Rodrigues descarta possibilidade de cancelamento do carnaval de Salvador por causa da ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "11:10",
-        "url": "https://www.jornalfolhadoestado.com/especiais/carnaval/jeronimo-rodrigues-descarta-possibilidade-de-cancelamento-do-carnaval-de-salvador-por-causa-da-mpox/",
-        "img": "https://picsum.photos/seed/462/800/400"
-    },
-    {
-        "titulo": "Calor intenso aumenta procura por ventiladores e aparelhos de ar-condicionado em Feira de Santa",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "11:10",
-        "url": "https://www.acordacidade.com.br/feira-de-santana/calor-intenso-aumenta-procura-por-ventiladores-e-aparelhos-de-ar-condicionado-em-feira-de-santana/",
-        "img": "https://picsum.photos/seed/429/800/400"
-    },
-    {
-        "titulo": "Após quatro meses de tensão, Brasil e EUA selam acordo diplomático",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "11:10",
-        "url": "https://www.acordacidade.com.br/politica/apos-quatro-meses-de-tensao-brasil-e-eua-selam-acordo-diplomatico/",
-        "img": "https://picsum.photos/seed/780/800/400"
-    },
-    {
-        "titulo": "Homem sem CNH adequada para dirigir caminhão se passa pelo pai e acaba preso na Bahia",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "11:10",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/22/homem-e-preso-na-bahia.ghtml",
-        "img": "https://picsum.photos/seed/280/800/400"
-    },
-    {
-        "titulo": "Assista aos telejornais da TV Subaé",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "11:10",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-        "img": "https://picsum.photos/seed/789/800/400"
-    },
-    {
-        "titulo": "Nota de Pesar – Dr. João Adami",
+        "titulo": "EBAT leva atualização sobre a RDC 1002/2025 a ASBs e TSBs em Ilhéus",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "ODONTOLOGIA",
         "fonte": "CRO-BA",
-        "data": "11:09",
-        "url": "https://croba.org.br/nota-de-pesar-dr-joao-adami/",
-        "img": "https://picsum.photos/seed/205/800/400"
+        "data": "18:40",
+        "url": "https://croba.org.br/ebat-leva-atualizacao-sobre-a-rdc-1002-2025-a-asbs-e-tsbs-em-ilheus/",
+        "img": "https://picsum.photos/seed/715/800/400"
+    },
+    {
+        "titulo": "RDC Nº 1.002/2025 – Justiça Federal suspende exigências estruturais da rdc nº 1.002/2025 da ANV",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:40",
+        "url": "https://croba.org.br/rdc-no-1-002-2025-justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
+        "img": "https://picsum.photos/seed/863/800/400"
+    },
+    {
+        "titulo": "São João da ABO-BA celebra tradição, alegria e união da classe odontológica",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "18:40",
+        "url": "https://abo-ba.org.br/sao-joao-da-abo-ba-celebra-tradicao-alegria-e-uniao-da-classe-odontologica/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/2.png"
+    },
+    {
+        "titulo": "Festival gratuito movimenta a programação de janeiro em Salvador",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:40",
+        "url": "https://www.acordacidade.com.br/agenda-cultural/festival-gratuito-movimenta-a-programacao-de-janeiro-em-salvador/",
+        "img": "https://picsum.photos/seed/483/800/400"
+    },
+    {
+        "titulo": "Itabuna recebe edição do EBAT com foco na atualização de ASBs e TSBs sobre a RDC 1002/2025",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:40",
+        "url": "https://croba.org.br/itabuna-recebe-edicao-do-ebat-com-foco-na-atualizacao-de-asbs-e-tsbs-sobre-a-rdc-1002-2025/",
+        "img": "https://picsum.photos/seed/49/800/400"
+    },
+    {
+        "titulo": "CFO amplia prazo para cirurgiões-dentistas solicitarem habilitações em Sedação por experiência ",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "18:40",
+        "url": "https://website.cfo.org.br/cfo-amplia-prazo-para-cirurgioes-dentistas-solicitarem-habilitacoes-em-sedacao-por-experiencia-profissional/",
+        "img": "https://picsum.photos/seed/152/800/400"
+    },
+    {
+        "titulo": "Polícia encontra explosivos e fuzil com suspeito de planejar ataques em Brasília",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "18:40",
+        "url": "https://www.jornalfolhadoestado.com/policia/policia-encontra-explosivos-e-fuzil-com-suspeito-de-planejar-ataques-em-brasilia/",
+        "img": "https://picsum.photos/seed/655/800/400"
     },
     {
         "titulo": "CRO-BA e Vigilância Sanitária dialogam sobre a RDC Anvisa nº 1002/2025",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "ODONTOLOGIA",
         "fonte": "CRO-BA",
-        "data": "11:09",
+        "data": "18:40",
         "url": "https://croba.org.br/cro-ba-e-vigilancia-sanitaria-dialogam-sobre-a-rdc-anvisa-no-1002-2025/",
-        "img": "https://picsum.photos/seed/713/800/400"
+        "img": "https://picsum.photos/seed/352/800/400"
     },
     {
-        "titulo": "Divulgada lista de sorteados para escolas e creches da Polícia Militar da BA",
+        "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "18:40",
+        "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
+    },
+    {
+        "titulo": "Nota de Pesar – Dr. João Adami",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:40",
+        "url": "https://croba.org.br/nota-de-pesar-dr-joao-adami/",
+        "img": "https://picsum.photos/seed/801/800/400"
+    },
+    {
+        "titulo": "Feira de Santana confirma mais três casos de Mpox e chega a oito registros da doença",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "18:40",
+        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/feira-de-santana-confirma-mais-tres-casos-de-mpox-e-chega-a-oito-registros-da-doenca/",
+        "img": "https://picsum.photos/seed/281/800/400"
+    },
+    {
+        "titulo": "Com 97 mil luzes e Papai Noel, casa natalina completa 25 anos em Feira de Santana",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:40",
+        "url": "https://www.acordacidade.com.br/feira-de-santana/com-97-mil-luzes-e-papai-noel-casa-natalina-completa-25-anos-em-feira-de-santana/",
+        "img": "https://picsum.photos/seed/900/800/400"
+    },
+    {
+        "titulo": "Superlua de Natal será a maior desde 2019; veja como observar",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "18:40",
+        "url": "https://www.jornalfolhadoestado.com/brasil/superlua-de-natal-sera-a-maior-desde-2019-veja-como-observar/",
+        "img": "https://picsum.photos/seed/883/800/400"
+    },
+    {
+        "titulo": "Prefeitura de cidade baiana abre concurso com 180 vagas e salários de até R$ 6 mil",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "11:10",
-        "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/22/divulgada-lista-de-sorteados-para-escolas-e-creches-da-policia-militar-da-ba.ghtml",
-        "img": "https://picsum.photos/seed/233/800/400"
+        "data": "18:40",
+        "url": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/23/vagas-selecao-interior-da-bahia.ghtml",
+        "img": "https://picsum.photos/seed/440/800/400"
+    },
+    {
+        "titulo": "Cerca de 5 mil policiais e bombeiros serão empregados durante o Festival Virada 2027",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:40",
+        "url": "https://www.acordacidade.com.br/policia/cerca-de-5-mil-policiais-e-bombeiros-serao-empregados-durante-o-festival-virada-2027/",
+        "img": "https://picsum.photos/seed/681/800/400"
+    },
+    {
+        "titulo": "Comunidades da zona rural de Feira recebem serviços de saúde itinerante",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:40",
+        "url": "https://www.acordacidade.com.br/feira-de-santana/comunidades-da-zona-rural-de-feira-recebem-servicos-de-saude-itinerante/",
+        "img": "https://picsum.photos/seed/411/800/400"
+    },
+    {
+        "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "18:40",
+        "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
+    },
+    {
+        "titulo": "Homem cai em fossa de aproximadamente quatro metros e é resgatado na Bahia",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:40",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/23/homem-cai-em-fossa-e-e-resgatado-na-bahia.ghtml",
+        "img": "https://picsum.photos/seed/968/800/400"
+    },
+    {
+        "titulo": "ESCLARECIMENTO SOBRE A HARMONIZAÇÃO OROFACIAL",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "18:40",
+        "url": "https://website.cfo.org.br/esclarecimento-sobre-a-harmonizacao-orofacial/",
+        "img": "https://picsum.photos/seed/48/800/400"
+    },
+    {
+        "titulo": "Decoração natalina atrai centenas de visitantes a espaços públicos de Feira de Santana",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:40",
+        "url": "https://www.acordacidade.com.br/feira-de-santana/decoracao-natalina-atrai-centenas-de-visitantes-a-espacos-publicos-de-feira-de-santana/",
+        "img": "https://picsum.photos/seed/200/800/400"
+    },
+    {
+        "titulo": "Natal: veja o que abre e fecha na véspera e no feriado em Feira de Santana",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:40",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/23/veja-o-que-abre-e-fecha-em-feira-de-santana.ghtml",
+        "img": "https://picsum.photos/seed/775/800/400"
+    },
+    {
+        "titulo": "Vira Nordeste 2027 prepara segunda edição com estrutura ampliada e programação especial em Feir",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "18:40",
+        "url": "https://www.acordacidade.com.br/feira-de-santana/vira-nordeste-2027-prepara-segunda-edicao-com-estrutura-ampliada-e-programacao-especial-em-feira-de-santana/",
+        "img": "https://picsum.photos/seed/154/800/400"
+    },
+    {
+        "titulo": "RDC ANVISA N°1.002/2025 AGORA COM NORMA COMENTADA",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "18:40",
+        "url": "https://croba.org.br/rdc-anvisa-n1-002-2025-agora-com-norma-comentada/",
+        "img": "https://picsum.photos/seed/577/800/400"
+    },
+    {
+        "titulo": "Dois homens são mortos a tiros e duas pessoas ficam feridas em cidades da região de Feira de Sa",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "18:40",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/23/crimes-interior-da-bahia.ghtml",
+        "img": "https://picsum.photos/seed/603/800/400"
     }
 ]
