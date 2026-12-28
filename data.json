@@ -1,218 +1,326 @@
 [
     {
-        "titulo": "Bebê de 1 ano e seis meses morre afogada em piscina na Bahia",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "20:22",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/26/bebe-morre-afogada-em-piscina-na-bahia.ghtml",
-        "img": "https://picsum.photos/seed/241/800/400"
-    },
-    {
         "titulo": "Prefeitura divulga atrações da tradicional Festa de Reis de Tiquaruçu; confira",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "20:22",
+        "data": "00:35",
         "url": "https://www.acordacidade.com.br/feira-de-santana/prefeitura-divulga-atracoes-da-tradicional-festa-de-reis-de-tiquarucu-confira/",
-        "img": "https://picsum.photos/seed/520/800/400"
+        "img": "https://picsum.photos/seed/873/800/400"
     },
     {
-        "titulo": "De volta ao passado: os carros antigos que ainda despertam a curiosidade dos brasileiro, segund",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "20:22",
-        "url": "https://www.acordacidade.com.br/variedades/curiosidades/de-volta-ao-passado-os-carros-antigos-que-ainda-despertam-a-curiosidade-dos-brasileiro-segundo-levantamento/",
-        "img": "https://picsum.photos/seed/864/800/400"
-    },
-    {
-        "titulo": "MC Lavinne é enterrado sob forte comoção em Feira de Santana",
+        "titulo": "Bebê de 1 ano e seis meses morre afogada em piscina na Bahia",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "20:22",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/26/mc-lavinne-e-enterrado-sob-forte-comocao-em-feira-de-santana.ghtml",
-        "img": "https://picsum.photos/seed/174/800/400"
+        "data": "00:35",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/26/bebe-morre-afogada-em-piscina-na-bahia.ghtml",
+        "img": "https://picsum.photos/seed/673/800/400"
     },
     {
-        "titulo": "Anuidade 2027 já está disponível para cirurgiões-dentistas e demais profissionais da Odontologi",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "20:21",
-        "url": "https://website.cfo.org.br/anuidade-2027-ja-esta-disponivel-para-cirurgioes-dentistas-e-demais-profissionais-da-odontologia/",
-        "img": "https://picsum.photos/seed/781/800/400"
-    },
-    {
-        "titulo": "Mulher é morta a facadas e companheiro é procurado suspeito do crime na BA; homem também teria ",
+        "titulo": "Nota de Pesar – Dr. João Adami",
         "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "20:22",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/27/mulher-e-morta-na-ba.ghtml",
-        "img": "https://picsum.photos/seed/228/800/400"
-    },
-    {
-        "titulo": "Justiça Federal suspende exigências estruturais da RDC nº 1.002/2025 da Anvisa",
-        "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "20:21",
-        "url": "https://website.cfo.org.br/justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
-        "img": "https://picsum.photos/seed/549/800/400"
+        "fonte": "CRO-BA",
+        "data": "00:34",
+        "url": "https://croba.org.br/nota-de-pesar-dr-joao-adami/",
+        "img": "https://picsum.photos/seed/362/800/400"
     },
     {
-        "titulo": "ESCLARECIMENTO SOBRE A HARMONIZAÇÃO OROFACIAL",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "20:21",
-        "url": "https://website.cfo.org.br/esclarecimento-sobre-a-harmonizacao-orofacial/",
-        "img": "https://picsum.photos/seed/498/800/400"
-    },
-    {
-        "titulo": "Inmet estende alerta de onda de calor até terça-feira (29) em Feira  e  133 municípios baianos",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "20:22",
-        "url": "https://www.jornalfolhadoestado.com/municipios/inmet-estende-alerta-de-onda-de-calor-ate-terca-feira-29-em-feira-e-133-municipios-baianos/",
-        "img": "https://picsum.photos/seed/224/800/400"
-    },
-    {
-        "titulo": "Vídeo: Cantor Thiago Aquino e equipe salvam mulher de carro capotado na Bahia",
+        "titulo": "EBAT leva atualização sobre a RDC 1002/2025 a ASBs e TSBs em Ilhéus",
         "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "20:22",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/27/thiago-aquino-e-equipe-salvam-mulher.ghtml",
-        "img": "https://picsum.photos/seed/966/800/400"
-    },
-    {
-        "titulo": "Morre Walmir Lima, gigante do samba da Bahia, aos 95 anos",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "20:22",
-        "url": "https://www.jornalfolhadoestado.com/cultura/morre-walmir-lima-gigante-do-samba-da-bahia-aos-95-anos/",
-        "img": "https://picsum.photos/seed/116/800/400"
-    },
-    {
-        "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas para fins de tributação",
-        "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "20:21",
-        "url": "https://website.cfo.org.br/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-para-fins-de-tributacao/",
-        "img": "https://picsum.photos/seed/649/800/400"
-    },
-    {
-        "titulo": "Polícia prende trio suspeito de matar idoso em São Gonçalo dos Campos",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "20:22",
-        "url": "https://www.acordacidade.com.br/policia/policia-prende-trio-suspeito-de-matar-idoso-em-sao-goncalo-dos-campos/",
-        "img": "https://picsum.photos/seed/826/800/400"
-    },
-    {
-        "titulo": "Programa federal leva CEP a 16,3 milhões de moradores de comunidades",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "20:22",
-        "url": "https://www.jornalfolhadoestado.com/brasil/programa-federal-leva-cep-a-163-milhoes-de-moradores-de-comunidades/",
-        "img": "https://picsum.photos/seed/212/800/400"
-    },
-    {
-        "titulo": "Vereador Lulinha lamenta falecimento de Dona Dudu, líder comunitária do distrito da Matinha",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "20:22",
-        "url": "https://www.acordacidade.com.br/feira-de-santana/vereador-lulinha-lamenta-falecimento-de-dona-dudu-lider-comunitaria-do-distrito-da-matinha/",
-        "img": "https://picsum.photos/seed/289/800/400"
-    },
-    {
-        "titulo": "CFO amplia prazo para cirurgiões-dentistas solicitarem habilitações em Sedação por experiência ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "20:21",
-        "url": "https://website.cfo.org.br/cfo-amplia-prazo-para-cirurgioes-dentistas-solicitarem-habilitacoes-em-sedacao-por-experiencia-profissional/",
-        "img": "https://picsum.photos/seed/480/800/400"
-    },
-    {
-        "titulo": "Boca seca, refluxo e desgaste dentário: entenda os possíveis efeitos das canetas emagrecedoras ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "20:21",
-        "url": "https://website.cfo.org.br/boca-seca-refluxo-e-desgaste-dentario-entenda-os-possiveis-efeitos-das-canetas-emagrecedoras-na-saude-bucal/",
-        "img": "https://picsum.photos/seed/879/800/400"
-    },
-    {
-        "titulo": "MC Lavinne é enterrado sob forte comoção em Feira de Santana",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "20:22",
-        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/mc-lavinne-e-enterrado-sob-forte-comocao-em-feira-de-santana/",
-        "img": "https://picsum.photos/seed/111/800/400"
-    },
-    {
-        "titulo": "Autônomos ganham mais dois meses para fazer inscrição no CNPJ técnico",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "20:22",
-        "url": "https://www.acordacidade.com.br/brasil/autonomos-ganham-mais-dois-meses-para-fazer-inscricao-no-cnpj-tecnico/",
-        "img": "https://picsum.photos/seed/437/800/400"
-    },
-    {
-        "titulo": "Inauguração do Tanque da Matinha é adiada em razão de morte de líder comunitária",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "20:22",
-        "url": "https://www.acordacidade.com.br/feira-de-santana/inauguracao-do-tanque-da-matinha-e-adiada-em-razao-de-morte-de-lider-comunitaria/",
-        "img": "https://picsum.photos/seed/931/800/400"
-    },
-    {
-        "titulo": "Réveillon 2027: confira a programação de festas em cidades do interior da Bahia",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "20:22",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/26/confira-a-programacao-de-festas-em-cidades-do-interior-da-bahia.ghtml",
-        "img": "https://picsum.photos/seed/490/800/400"
+        "fonte": "CRO-BA",
+        "data": "00:34",
+        "url": "https://croba.org.br/ebat-leva-atualizacao-sobre-a-rdc-1002-2025-a-asbs-e-tsbs-em-ilheus/",
+        "img": "https://picsum.photos/seed/325/800/400"
     },
     {
         "titulo": "Festival no interior da Bahia terá Raça Negra, Lauana Prado e Dorgival Dantas",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "20:22",
+        "data": "00:35",
         "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/26/festival-no-interior-da-bahia-tera-raca-negra-lauana-prado-e-dorgival-dantas.ghtml",
-        "img": "https://picsum.photos/seed/185/800/400"
+        "img": "https://picsum.photos/seed/899/800/400"
     },
     {
         "titulo": "Lula confirma Kassab e Fátima Bezerra para ministérios em 2027",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Folha do Estado",
-        "data": "20:22",
+        "data": "00:35",
         "url": "https://www.jornalfolhadoestado.com/politica/lula-confirma-kassab-e-fatima-bezerra-para-ministerios-em-2027/",
-        "img": "https://picsum.photos/seed/460/800/400"
+        "img": "https://picsum.photos/seed/603/800/400"
+    },
+    {
+        "titulo": "RDC ANVISA N°1.002/2025 AGORA COM NORMA COMENTADA",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "00:34",
+        "url": "https://croba.org.br/rdc-anvisa-n1-002-2025-agora-com-norma-comentada/",
+        "img": "https://picsum.photos/seed/786/800/400"
+    },
+    {
+        "titulo": "MC Lavinne é enterrado sob forte comoção em Feira de Santana",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "00:35",
+        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/mc-lavinne-e-enterrado-sob-forte-comocao-em-feira-de-santana/",
+        "img": "https://picsum.photos/seed/779/800/400"
+    },
+    {
+        "titulo": "São João da ABO-BA celebra tradição, alegria e união da classe odontológica",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "00:34",
+        "url": "https://abo-ba.org.br/sao-joao-da-abo-ba-celebra-tradicao-alegria-e-uniao-da-classe-odontologica/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/2.png"
+    },
+    {
+        "titulo": "Itabuna recebe edição do EBAT com foco na atualização de ASBs e TSBs sobre a RDC 1002/2025",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "00:34",
+        "url": "https://croba.org.br/itabuna-recebe-edicao-do-ebat-com-foco-na-atualizacao-de-asbs-e-tsbs-sobre-a-rdc-1002-2025/",
+        "img": "https://picsum.photos/seed/358/800/400"
+    },
+    {
+        "titulo": "Autônomos ganham mais dois meses para fazer inscrição no CNPJ técnico",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "00:35",
+        "url": "https://www.acordacidade.com.br/brasil/autonomos-ganham-mais-dois-meses-para-fazer-inscricao-no-cnpj-tecnico/",
+        "img": "https://picsum.photos/seed/693/800/400"
+    },
+    {
+        "titulo": "CFO amplia prazo para cirurgiões-dentistas solicitarem habilitações em Sedação por experiência ",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "00:34",
+        "url": "https://website.cfo.org.br/cfo-amplia-prazo-para-cirurgioes-dentistas-solicitarem-habilitacoes-em-sedacao-por-experiencia-profissional/",
+        "img": "https://picsum.photos/seed/239/800/400"
+    },
+    {
+        "titulo": "Réveillon 2027: confira a programação de festas em cidades do interior da Bahia",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "00:35",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/26/confira-a-programacao-de-festas-em-cidades-do-interior-da-bahia.ghtml",
+        "img": "https://picsum.photos/seed/638/800/400"
+    },
+    {
+        "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "00:34",
+        "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
+    },
+    {
+        "titulo": "ESCLARECIMENTO SOBRE A HARMONIZAÇÃO OROFACIAL",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "00:34",
+        "url": "https://website.cfo.org.br/esclarecimento-sobre-a-harmonizacao-orofacial/",
+        "img": "https://picsum.photos/seed/311/800/400"
+    },
+    {
+        "titulo": "Após 20 anos, Lula confirma retorno ao Fórum Econômico de Davos",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "00:35",
+        "url": "https://www.acordacidade.com.br/politica/apos-20-anos-lula-confirma-retorno-ao-forum-economico-de-davos/",
+        "img": "https://picsum.photos/seed/101/800/400"
+    },
+    {
+        "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas para fins de tributação",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "00:34",
+        "url": "https://website.cfo.org.br/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-para-fins-de-tributacao/",
+        "img": "https://picsum.photos/seed/65/800/400"
+    },
+    {
+        "titulo": "Anuidade 2027 já está disponível para cirurgiões-dentistas e demais profissionais da Odontologi",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "00:34",
+        "url": "https://website.cfo.org.br/anuidade-2027-ja-esta-disponivel-para-cirurgioes-dentistas-e-demais-profissionais-da-odontologia/",
+        "img": "https://picsum.photos/seed/728/800/400"
+    },
+    {
+        "titulo": "Justiça Federal suspende exigências estruturais da RDC nº 1.002/2025 da Anvisa",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "00:34",
+        "url": "https://website.cfo.org.br/justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
+        "img": "https://picsum.photos/seed/11/800/400"
+    },
+    {
+        "titulo": "Boca seca, refluxo e desgaste dentário: entenda os possíveis efeitos das canetas emagrecedoras ",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "00:34",
+        "url": "https://website.cfo.org.br/boca-seca-refluxo-e-desgaste-dentario-entenda-os-possiveis-efeitos-das-canetas-emagrecedoras-na-saude-bucal/",
+        "img": "https://picsum.photos/seed/237/800/400"
+    },
+    {
+        "titulo": "CRO-BA e Vigilância Sanitária dialogam sobre a RDC Anvisa nº 1002/2025",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "00:34",
+        "url": "https://croba.org.br/cro-ba-e-vigilancia-sanitaria-dialogam-sobre-a-rdc-anvisa-no-1002-2025/",
+        "img": "https://picsum.photos/seed/218/800/400"
+    },
+    {
+        "titulo": "Casal fica ferido após grave acidente de moto em Conceição do Coité",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "00:35",
+        "url": "https://www.acordacidade.com.br/feira-de-santana/acidentes/casal-fica-ferido-apos-grave-acidente-de-moto-em-conceicao-do-coite/",
+        "img": "https://picsum.photos/seed/610/800/400"
+    },
+    {
+        "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "00:34",
+        "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
+    },
+    {
+        "titulo": "Morre Walmir Lima, gigante do samba da Bahia, aos 95 anos",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "00:35",
+        "url": "https://www.jornalfolhadoestado.com/cultura/morre-walmir-lima-gigante-do-samba-da-bahia-aos-95-anos/",
+        "img": "https://picsum.photos/seed/147/800/400"
+    },
+    {
+        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "00:34",
+        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
+    },
+    {
+        "titulo": "Vídeo: Cantor Thiago Aquino e equipe salvam mulher de carro capotado na Bahia",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "00:35",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/27/thiago-aquino-e-equipe-salvam-mulher.ghtml",
+        "img": "https://picsum.photos/seed/786/800/400"
+    },
+    {
+        "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "00:34",
+        "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
+    },
+    {
+        "titulo": "Idosa morre em incêndio em casa de repouso irregular em São Paulo",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "00:35",
+        "url": "https://www.acordacidade.com.br/brasil/idosa-morre-em-incendio-em-casa-de-repouso-irregular-em-sao-paulo/",
+        "img": "https://picsum.photos/seed/579/800/400"
+    },
+    {
+        "titulo": "Inmet estende alerta de onda de calor até terça-feira (29) em Feira  e  133 municípios baianos",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "00:35",
+        "url": "https://www.jornalfolhadoestado.com/municipios/inmet-estende-alerta-de-onda-de-calor-ate-terca-feira-29-em-feira-e-133-municipios-baianos/",
+        "img": "https://picsum.photos/seed/573/800/400"
+    },
+    {
+        "titulo": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "00:35",
+        "url": "https://www.acordacidade.com.br/esportes/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia/",
+        "img": "https://picsum.photos/seed/624/800/400"
     },
     {
         "titulo": "Mulher é morta a golpes de garrafa de vidro durante briga generalizada na Bahia; suspeita foi p",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Folha do Estado",
-        "data": "20:22",
+        "data": "00:35",
         "url": "https://www.jornalfolhadoestado.com/policia/mulher-e-morta-a-golpes-de-garrafa-de-vidro-durante-briga-generalizada-na-bahia-suspeita-foi-presa/",
-        "img": "https://picsum.photos/seed/586/800/400"
+        "img": "https://picsum.photos/seed/879/800/400"
+    },
+    {
+        "titulo": "MC Lavinne é enterrado sob forte comoção em Feira de Santana",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "00:35",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/26/mc-lavinne-e-enterrado-sob-forte-comocao-em-feira-de-santana.ghtml",
+        "img": "https://picsum.photos/seed/628/800/400"
+    },
+    {
+        "titulo": "Café &#038; Prosa promove reflexão sobre autocuidado na ABO-BA",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "00:34",
+        "url": "https://abo-ba.org.br/cafe-prosa-promove-reflexao-sobre-autocuidado-na-abo-ba/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/1.png"
+    },
+    {
+        "titulo": "Programa federal leva CEP a 16,3 milhões de moradores de comunidades",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "00:35",
+        "url": "https://www.jornalfolhadoestado.com/brasil/programa-federal-leva-cep-a-163-milhoes-de-moradores-de-comunidades/",
+        "img": "https://picsum.photos/seed/773/800/400"
+    },
+    {
+        "titulo": "RDC Nº 1.002/2025 – Justiça Federal suspende exigências estruturais da rdc nº 1.002/2025 da ANV",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "00:34",
+        "url": "https://croba.org.br/rdc-no-1-002-2025-justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
+        "img": "https://picsum.photos/seed/30/800/400"
+    },
+    {
+        "titulo": "Mulher é morta a facadas e companheiro é procurado suspeito do crime na BA; homem também teria ",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "00:35",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/27/mulher-e-morta-na-ba.ghtml",
+        "img": "https://picsum.photos/seed/284/800/400"
     }
 ]
