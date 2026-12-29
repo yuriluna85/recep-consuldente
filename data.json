@@ -1,218 +1,272 @@
 [
     {
-        "titulo": "Boca seca, refluxo e desgaste dentário: entenda os possíveis efeitos das canetas emagrecedoras ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "18:33",
-        "url": "https://website.cfo.org.br/boca-seca-refluxo-e-desgaste-dentario-entenda-os-possiveis-efeitos-das-canetas-emagrecedoras-na-saude-bucal/",
-        "img": "https://picsum.photos/seed/706/800/400"
-    },
-    {
-        "titulo": "Mortes nas rodovias federais da Bahia caem 64,7% durante o Natal",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "18:34",
-        "url": "https://www.jornalfolhadoestado.com/policia/mortes-nas-rodovias-federais-da-bahia-caem-647-durante-o-natal/",
-        "img": "https://picsum.photos/seed/378/800/400"
-    },
-    {
-        "titulo": "SSA FC vai mandar jogos do Baianão 2027 no Estádio Carneirão, em Alagoinhas",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "18:34",
-        "url": "https://www.jornalfolhadoestado.com/esportes/ssa-fc-vai-mandar-jogos-do-baianao-2027-no-estadio-carneirao-em-alagoinhas/",
-        "img": "https://picsum.photos/seed/165/800/400"
-    },
-    {
-        "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas para fins de tributação",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "18:33",
-        "url": "https://website.cfo.org.br/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-para-fins-de-tributacao/",
-        "img": "https://picsum.photos/seed/349/800/400"
-    },
-    {
-        "titulo": "Vídeos do g1 e TV Subaé - segunda-feira, 28 de dezembro de 2026",
+        "titulo": "Assista aos telejornais da TV Subaé ",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "18:34",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/edicao/2026/12/28/videos-do-g1-e-tv-subae-segunda-feira-28-de-dezembro-de-2026.ghtml",
-        "img": "https://picsum.photos/seed/919/800/400"
-    },
-    {
-        "titulo": "Coleta de lixo segue calendário normal em Feira de Santana, afirma secretário",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "18:34",
-        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/coleta-de-lixo-segue-calendario-normal-em-feira-de-santana-afirma-secretario/",
-        "img": "https://picsum.photos/seed/808/800/400"
-    },
-    {
-        "titulo": "Novos ônibus chegam a Feira de Santana em meio a reclamações de passageiros e previsão de aumen",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "18:34",
-        "url": "https://www.acordacidade.com.br/feira-de-santana/novos-onibus-chegam-a-feira-de-santana-em-meio-a-reclamacoes-de-passageiros-e-previsao-de-aumento-na-tarifa/",
-        "img": "https://picsum.photos/seed/551/800/400"
-    },
-    {
-        "titulo": "Justiça Federal suspende exigências estruturais da RDC nº 1.002/2025 da Anvisa",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "18:33",
-        "url": "https://website.cfo.org.br/justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
-        "img": "https://picsum.photos/seed/229/800/400"
-    },
-    {
-        "titulo": "Motociclista de 50 anos morre após bater moto contra poste em Feira de Santana",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "18:34",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/28/motociclista-de-50-anos-morre-apos-bater-moto-contra-poste-em-feira-de-santana.ghtml",
-        "img": "https://picsum.photos/seed/529/800/400"
-    },
-    {
-        "titulo": "ESCLARECIMENTO SOBRE A HARMONIZAÇÃO OROFACIAL",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "18:33",
-        "url": "https://website.cfo.org.br/esclarecimento-sobre-a-harmonizacao-orofacial/",
-        "img": "https://picsum.photos/seed/756/800/400"
-    },
-    {
-        "titulo": "Homem que estava desaparecido há 15 dias é encontrado morto em terreno baldio na Bahia",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "18:34",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/28/homem-que-estava-desaparecido-ha-15-dias-e-encontrado-morto-em-terreno-baldio-na-bahia.ghtml",
-        "img": "https://picsum.photos/seed/891/800/400"
-    },
-    {
-        "titulo": "Mulher que invadiu casa com machado e agrediu PM tem prisão preventiva decretada",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "18:34",
-        "url": "https://www.acordacidade.com.br/bahia/mulher-que-invadiu-casa-com-machado-e-agrediu-pm-tem-prisao-preventiva-decretada/",
-        "img": "https://picsum.photos/seed/291/800/400"
-    },
-    {
-        "titulo": "Assista as telejornais da TV Subaé ",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "18:34",
+        "data": "02:09",
         "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-        "img": "https://picsum.photos/seed/260/800/400"
+        "img": "https://picsum.photos/seed/536/800/400"
     },
     {
-        "titulo": "Chuva de granizo atinge distrito baiano durante onda de calor",
+        "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
         "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "18:34",
-        "url": "https://www.jornalfolhadoestado.com/municipios/chuva-de-granizo-atinge-distrito-baiano-durante-onda-de-calor/",
-        "img": "https://picsum.photos/seed/130/800/400"
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "02:09",
+        "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
     },
     {
-        "titulo": "Guga Leal é reconduzido ao cargo de procurador-geral de Feira de Santana",
+        "titulo": "Idoso é morto após se recusar a ingerir bebida alcoólica na Bahia",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "02:09",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/28/idoso-e-morto-apos-se-recusar-a-ingerir-bebida-alcoolica-em-sao-goncalo-dos-campos.ghtml",
+        "img": "https://picsum.photos/seed/33/800/400"
+    },
+    {
+        "titulo": "Café &#038; Prosa promove reflexão sobre autocuidado na ABO-BA",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "02:09",
+        "url": "https://abo-ba.org.br/cafe-prosa-promove-reflexao-sobre-autocuidado-na-abo-ba/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/1.png"
+    },
+    {
+        "titulo": "Operação Réveillon: PM reforça fiscalização nas estradas da Bahia",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "18:34",
-        "url": "https://www.acordacidade.com.br/dilton-e-feito/guga-leal-e-reconduzido-ao-cargo-de-procurador-geral-de-feira-de-santana/",
-        "img": "https://picsum.photos/seed/183/800/400"
+        "data": "02:09",
+        "url": "https://www.acordacidade.com.br/policia/operacao-reveillon-pm-reforca-fiscalizacao-nas-estradas-da-bahia/",
+        "img": "https://picsum.photos/seed/981/800/400"
     },
     {
         "titulo": "CFO amplia prazo para cirurgiões-dentistas solicitarem habilitações em Sedação por experiência ",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "CFO Federal",
-        "data": "18:33",
+        "data": "02:09",
         "url": "https://website.cfo.org.br/cfo-amplia-prazo-para-cirurgioes-dentistas-solicitarem-habilitacoes-em-sedacao-por-experiencia-profissional/",
-        "img": "https://picsum.photos/seed/547/800/400"
+        "img": "https://picsum.photos/seed/929/800/400"
     },
     {
-        "titulo": "Servidora da Câmara de Feira de Santana há 44 anos receberá Comenda Maria Quitéria",
+        "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "02:09",
+        "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
+    },
+    {
+        "titulo": "Lula convoca reunião de emergência após ataque dos EUA contra Cuba",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "02:09",
+        "url": "https://www.jornalfolhadoestado.com/politica/lula-convoca-reuniao-de-emergencia-apos-ataque-dos-eua-contra-cuba/",
+        "img": "https://picsum.photos/seed/678/800/400"
+    },
+    {
+        "titulo": "Homem que estava desaparecido há 15 dias é encontrado morto em terreno baldio na Bahia",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "02:09",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/28/homem-que-estava-desaparecido-ha-15-dias-e-encontrado-morto-em-terreno-baldio-na-bahia.ghtml",
+        "img": "https://picsum.photos/seed/750/800/400"
+    },
+    {
+        "titulo": "Motociclista de 50 anos morre após bater moto contra poste em Feira de Santana",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "02:09",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/28/motociclista-de-50-anos-morre-apos-bater-moto-contra-poste-em-feira-de-santana.ghtml",
+        "img": "https://picsum.photos/seed/257/800/400"
+    },
+    {
+        "titulo": "Festa de Reis de Tiquaruçu: beleza, tradição e muita animação nos dias 9 e 10 de janeiro",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "02:09",
+        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/festa-de-reis-de-tiquarucu-beleza-tradicao-e-muita-animacao-nos-dias-9-e-10-de-janeiro/",
+        "img": "https://picsum.photos/seed/695/800/400"
+    },
+    {
+        "titulo": "Oposição nos EUA promete restringir poderes de guerra de Trump",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "18:34",
-        "url": "https://www.acordacidade.com.br/feira-de-santana/servidora-da-camara-de-feira-de-santana-ha-44-anos-recebera-comenda-maria-quiteria/",
-        "img": "https://picsum.photos/seed/134/800/400"
+        "data": "02:09",
+        "url": "https://www.acordacidade.com.br/mundo/oposicao-nos-eua-promete-restringir-poderes-de-guerra-de-trump/",
+        "img": "https://picsum.photos/seed/452/800/400"
     },
     {
-        "titulo": "Operação Paredão: PM intensifica fiscalização contra a poluição sonora em Feira de Santana",
+        "titulo": "MPBA apresenta programa inédito de reciclagem sustentável com remuneração de catadores",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "02:09",
+        "url": "https://www.jornalfolhadoestado.com/municipios/mpba-apresenta-programa-inedito-de-reciclagem-sustentavel-com-remuneracao-de-catadores/",
+        "img": "https://picsum.photos/seed/345/800/400"
+    },
+    {
+        "titulo": "Boca seca, refluxo e desgaste dentário: entenda os possíveis efeitos das canetas emagrecedoras ",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "02:09",
+        "url": "https://website.cfo.org.br/boca-seca-refluxo-e-desgaste-dentario-entenda-os-possiveis-efeitos-das-canetas-emagrecedoras-na-saude-bucal/",
+        "img": "https://picsum.photos/seed/549/800/400"
+    },
+    {
+        "titulo": "PRF registra queda em ocorrências de trânsito nas rodovias da Bahia durante feriadão de Natal; ",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "02:09",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/28/prf-registra-queda-em-ocorrencias-de-transito-nas-rodovias-da-bahia-durante-feriadao-de-natal.ghtml",
+        "img": "https://picsum.photos/seed/607/800/400"
+    },
+    {
+        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "02:09",
+        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
+    },
+    {
+        "titulo": "Formada na UEFS, Daniele Cardoso, seguirá na equipe econômica de Lula",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "02:09",
+        "url": "https://www.jornalfolhadoestado.com/politica/formada-na-uefs-daniele-cardoso-seguira-na-equipe-economica-de-lula/",
+        "img": "https://picsum.photos/seed/995/800/400"
+    },
+    {
+        "titulo": "Banco Central cria regras para oferta de crédito e empréstimos no Pix",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "18:34",
-        "url": "https://www.acordacidade.com.br/policia/operacao-paredao-pm-intensifica-fiscalizacao-contra-a-poluicao-sonora-em-feira-de-santana/",
-        "img": "https://picsum.photos/seed/111/800/400"
+        "data": "02:09",
+        "url": "https://www.acordacidade.com.br/brasil/banco-central-cria-regras-para-oferta-de-credito-e-emprestimos-no-pix/",
+        "img": "https://picsum.photos/seed/910/800/400"
     },
     {
         "titulo": "Anuidade 2027 já está disponível para cirurgiões-dentistas e demais profissionais da Odontologi",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "CFO Federal",
-        "data": "18:33",
+        "data": "02:09",
         "url": "https://website.cfo.org.br/anuidade-2027-ja-esta-disponivel-para-cirurgioes-dentistas-e-demais-profissionais-da-odontologia/",
-        "img": "https://picsum.photos/seed/795/800/400"
+        "img": "https://picsum.photos/seed/649/800/400"
     },
     {
-        "titulo": "Homem é morto a tiros após quatro suspeitos pedirem água em Feira de Santana",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "18:34",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/28/homem-e-morto-a-tiros-apos-quatro-suspeitos-pedirem-agua-em-feira-de-santana.ghtml",
-        "img": "https://picsum.photos/seed/44/800/400"
-    },
-    {
-        "titulo": "Ídolo do Vitória, Flávio Tanajura vai treinar equipe do futebol chinês",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "18:34",
-        "url": "https://www.jornalfolhadoestado.com/esportes/idolo-do-vitoria-flavio-tanajura-vai-treinar-equipe-do-futebol-chines/",
-        "img": "https://picsum.photos/seed/559/800/400"
-    },
-    {
-        "titulo": "Game-Con passa a integrar Calendário Oficial de Eventos de Feira de Santana",
+        "titulo": "Prefeitura de Salvador apresenta esquema de serviços para o Festival Virada 2027",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Acorda Cidade",
-        "data": "18:34",
-        "url": "https://www.acordacidade.com.br/feira-de-santana/game-con-passa-a-integrar-calendario-oficial-de-eventos-de-feira-de-santana/",
-        "img": "https://picsum.photos/seed/409/800/400"
+        "data": "02:09",
+        "url": "https://www.acordacidade.com.br/bahia/salvador/prefeitura-de-salvador-apresenta-esquema-de-servicos-para-o-festival-virada-2027/",
+        "img": "https://picsum.photos/seed/565/800/400"
     },
     {
-        "titulo": "Festa de Reis celebra mais de 200 anos de tradição em Feira de Santana; confira programação",
+        "titulo": "Vídeos do g1 e TV Subaé - segunda-feira, 28 de dezembro de 2026",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "18:34",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/28/festa-de-reis-em-feira-de-santana.ghtml",
-        "img": "https://picsum.photos/seed/205/800/400"
+        "data": "02:09",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/edicao/2026/12/28/videos-do-g1-e-tv-subae-segunda-feira-28-de-dezembro-de-2026.ghtml",
+        "img": "https://picsum.photos/seed/971/800/400"
     },
     {
-        "titulo": "Baba Solteiros x Casados reúne moradores do Caseb em festa de tradição e confraternização em Fe",
+        "titulo": "ONU condena ataque dos EUA a Cuba e alerta contra nova escalada",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "02:09",
+        "url": "https://www.acordacidade.com.br/mundo/onu-condena-ataque-dos-eua-a-cuba-e-alerta-contra-nova-escalada/",
+        "img": "https://picsum.photos/seed/450/800/400"
+    },
+    {
+        "titulo": "Coleta de lixo segue calendário normal em Feira de Santana, afirma secretário",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "Folha do Estado",
-        "data": "18:34",
-        "url": "https://www.jornalfolhadoestado.com/eventos-culturais/baba-solteiros-x-casados-reune-moradores-do-caseb-em-festa-de-tradicao-e-confraternizacao-em-feira-de-santana/",
-        "img": "https://picsum.photos/seed/936/800/400"
+        "data": "02:09",
+        "url": "https://www.jornalfolhadoestado.com/feira-de-santana/coleta-de-lixo-segue-calendario-normal-em-feira-de-santana-afirma-secretario/",
+        "img": "https://picsum.photos/seed/806/800/400"
+    },
+    {
+        "titulo": "Justiça Federal suspende exigências estruturais da RDC nº 1.002/2025 da Anvisa",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "02:09",
+        "url": "https://website.cfo.org.br/justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
+        "img": "https://picsum.photos/seed/684/800/400"
+    },
+    {
+        "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas para fins de tributação",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "02:09",
+        "url": "https://website.cfo.org.br/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-para-fins-de-tributacao/",
+        "img": "https://picsum.photos/seed/611/800/400"
+    },
+    {
+        "titulo": "ESCLARECIMENTO SOBRE A HARMONIZAÇÃO OROFACIAL",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "02:09",
+        "url": "https://website.cfo.org.br/esclarecimento-sobre-a-harmonizacao-orofacial/",
+        "img": "https://picsum.photos/seed/423/800/400"
+    },
+    {
+        "titulo": "Vitória anuncia saída de Fabri após duas temporadas e 60 jogos pelo clube",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "02:09",
+        "url": "https://www.jornalfolhadoestado.com/esportes/vitoria-anuncia-saida-de-fabri-apos-duas-temporadas-e-60-jogos-pelo-clube/",
+        "img": "https://picsum.photos/seed/94/800/400"
+    },
+    {
+        "titulo": "São João da ABO-BA celebra tradição, alegria e união da classe odontológica",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "02:09",
+        "url": "https://abo-ba.org.br/sao-joao-da-abo-ba-celebra-tradicao-alegria-e-uniao-da-classe-odontologica/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/2.png"
+    },
+    {
+        "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "02:09",
+        "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
+    },
+    {
+        "titulo": "Réveillon Salvador 2027: confira os 24 pontos de queima de fogos da capital",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "02:09",
+        "url": "https://www.acordacidade.com.br/bahia/salvador/reveillon-salvador-2027-confira-os-24-pontos-de-queima-de-fogos-da-capital/",
+        "img": "https://picsum.photos/seed/332/800/400"
     }
 ]
