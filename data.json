@@ -1,272 +1,326 @@
 [
     {
+        "titulo": "Jacó, ex-deputado estadual da Bahia, morre em Salvador",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "16:46",
+        "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/morre-jaco-ex-deputado-estadual-da-bahia.ghtml",
+        "img": "https://picsum.photos/seed/821/800/400"
+    },
+    {
+        "titulo": "CRO-BA e Vigilância Sanitária dialogam sobre a RDC Anvisa nº 1002/2025",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "16:45",
+        "url": "https://croba.org.br/cro-ba-e-vigilancia-sanitaria-dialogam-sobre-a-rdc-anvisa-no-1002-2025/",
+        "img": "https://picsum.photos/seed/810/800/400"
+    },
+    {
+        "titulo": "EBAT leva atualização sobre a RDC 1002/2025 a ASBs e TSBs em Ilhéus",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "16:45",
+        "url": "https://croba.org.br/ebat-leva-atualizacao-sobre-a-rdc-1002-2025-a-asbs-e-tsbs-em-ilheus/",
+        "img": "https://picsum.photos/seed/831/800/400"
+    },
+    {
+        "titulo": "Trump divulga mapa com 159 locais atacados no Irã",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "16:45",
+        "url": "https://www.jornalfolhadoestado.com/mundo/trump-divulga-mapa-com-159-locais-atacados-no-ira/",
+        "img": "https://picsum.photos/seed/627/800/400"
+    },
+    {
         "titulo": "ABO se torna  signatária do Manifesto ESG/ODS por Ambientes Sustentáveis, Saudáveis, Inteligent",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "09:54",
+        "data": "16:45",
         "url": "https://abo-ba.org.br/abo-se-torna-signataria-do-manifesto-esg-ods-por-ambientes-sustentaveis-saudaveis-inteligentes-e-felizes/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-23-at-09.02.46.jpeg"
-    },
-    {
-        "titulo": "CFO amplia prazo para cirurgiões-dentistas solicitarem habilitações em Sedação por experiência ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:54",
-        "url": "https://website.cfo.org.br/cfo-amplia-prazo-para-cirurgioes-dentistas-solicitarem-habilitacoes-em-sedacao-por-experiencia-profissional/",
-        "img": "https://picsum.photos/seed/130/800/400"
-    },
-    {
-        "titulo": "Duplo alerta na Bahia: estado tem risco de tempestade e baixa umidade neste sábado",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:54",
-        "url": "https://www.acordacidade.com.br/brasil/duplo-alerta-na-bahia-estado-tem-risco-de-tempestade-e-baixa-umidade-nesta-sabado/",
-        "img": "https://picsum.photos/seed/571/800/400"
     },
     {
         "titulo": "Assista aos telejornais da TV Subaé ",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "09:54",
+        "data": "16:46",
         "url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-        "img": "https://picsum.photos/seed/839/800/400"
+        "img": "https://picsum.photos/seed/920/800/400"
     },
     {
-        "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas para fins de tributação",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:54",
-        "url": "https://website.cfo.org.br/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-para-fins-de-tributacao/",
-        "img": "https://picsum.photos/seed/721/800/400"
-    },
-    {
-        "titulo": "VÍDEO: idoso de 78 anos morre após ser atropelado por moto enquanto andava de bicicleta na Bahi",
+        "titulo": "RDC Nº 1.002/2025 – Justiça Federal suspende exigências estruturais da rdc nº 1.002/2025 da ANV",
         "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:54",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2027/01/01/video-idoso-de-78-anos-morre-apos-ser-atropelado-por-moto-enquanto-andava-de-bicicleta-na-bahia.ghtml",
-        "img": "https://picsum.photos/seed/435/800/400"
-    },
-    {
-        "titulo": "Jacó, ex-deputado estadual da Bahia, morre em Salvador",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:54",
-        "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/morre-jaco-ex-deputado-estadual-da-bahia.ghtml",
-        "img": "https://picsum.photos/seed/929/800/400"
-    },
-    {
-        "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:54",
-        "url": "https://www.jornalfolhadoestado.com/brasil/salario-paternidade-pode-ser-pedido-a-partir-desta-sexta-entenda/",
-        "img": "https://picsum.photos/seed/105/800/400"
-    },
-    {
-        "titulo": "Novas regras para cartão de crédito entram em vigor em janeiro e preveem redução de limites em ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:54",
-        "url": "https://www.jornalfolhadoestado.com/brasil/novas-regras-para-cartao-de-credito-entram-em-vigor-em-janeiro-e-preveem-reducao-de-limites-em-julho/",
-        "img": "https://picsum.photos/seed/80/800/400"
-    },
-    {
-        "titulo": "Série de irregularidades, estrutura oxidada e mais: veja o que se sabe sobre acidente que matou",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:54",
-        "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/02/o-que-se-sabe-sobre-acidente-que-matou-medica-durante-reveillon-em-bar-na-bahia.ghtml",
-        "img": "https://picsum.photos/seed/204/800/400"
-    },
-    {
-        "titulo": "ESCLARECIMENTO SOBRE A HARMONIZAÇÃO OROFACIAL",
-        "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:54",
-        "url": "https://website.cfo.org.br/esclarecimento-sobre-a-harmonizacao-orofacial/",
-        "img": "https://picsum.photos/seed/981/800/400"
-    },
-    {
-        "titulo": "Justiça Federal suspende exigências estruturais da RDC nº 1.002/2025 da Anvisa",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:54",
-        "url": "https://website.cfo.org.br/justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
-        "img": "https://picsum.photos/seed/140/800/400"
-    },
-    {
-        "titulo": "Bombeiros dizem que estabelecimento que desabou durante festa de Réveillon em Salvador não tinh",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:54",
-        "url": "https://www.acordacidade.com.br/bahia/bombeiros-dizem-que-estabelecimento-que-desabou-durante-festa-de-reveillon-em-salvador-nao-tinha-licenca-para-eventos/",
-        "img": "https://picsum.photos/seed/553/800/400"
-    },
-    {
-        "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "09:54",
-        "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
-    },
-    {
-        "titulo": "São João da ABO-BA celebra tradição, alegria e união da classe odontológica",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "09:54",
-        "url": "https://abo-ba.org.br/sao-joao-da-abo-ba-celebra-tradicao-alegria-e-uniao-da-classe-odontologica/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/2.png"
-    },
-    {
-        "titulo": "Reino Unido proíbe permanentemente venda de cigarros a nascidos desde 1º de janeiro de 2009",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:54",
-        "url": "https://www.jornalfolhadoestado.com/mundo/reino-unido-proibe-permanentemente-venda-de-cigarros-a-nascidos-desde-1o-de-janeiro-de-2009/",
-        "img": "https://picsum.photos/seed/914/800/400"
-    },
-    {
-        "titulo": "Dupla de gaúchos pedala mais de 2 mil km até Brasília para participar da posse de Lula",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:54",
-        "url": "https://www.acordacidade.com.br/politica/dupla-de-gauchos-pedala-mais-de-2-mil-km-ate-brasilia-para-participar-da-posse-de-lula/",
-        "img": "https://picsum.photos/seed/783/800/400"
-    },
-    {
-        "titulo": "Na primeira homilia do ano, Papa Leão XIV critica idolatria do poder e da tecnologia",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:54",
-        "url": "https://www.jornalfolhadoestado.com/mundo/na-primeira-homilia-do-ano-papa-leao-xiv-critica-idolatria-do-poder-e-da-tecnologia/",
-        "img": "https://picsum.photos/seed/541/800/400"
-    },
-    {
-        "titulo": "Boca seca, refluxo e desgaste dentário: entenda os possíveis efeitos das canetas emagrecedoras ",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "CFO Federal",
-        "data": "09:54",
-        "url": "https://website.cfo.org.br/boca-seca-refluxo-e-desgaste-dentario-entenda-os-possiveis-efeitos-das-canetas-emagrecedoras-na-saude-bucal/",
-        "img": "https://picsum.photos/seed/348/800/400"
-    },
-    {
-        "titulo": "Idoso de 78 anos morre após ser atropelado por moto enquanto andava de bicicleta na Bahia",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:54",
-        "url": "https://www.jornalfolhadoestado.com/policia/idoso-de-78-anos-morre-apos-ser-atropelado-por-moto-enquanto-andava-de-bicicleta-na-bahia/",
-        "img": "https://picsum.photos/seed/370/800/400"
-    },
-    {
-        "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "ODONTOLOGIA",
-        "fonte": "ABO-BA",
-        "data": "09:54",
-        "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
-    },
-    {
-        "titulo": "Operação Verão tira 31 motos de circulação em Cabuçu",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Folha do Estado",
-        "data": "09:54",
-        "url": "https://www.jornalfolhadoestado.com/policia/operacao-verao-tira-31-motos-de-circulacao-em-cabucu/",
-        "img": "https://picsum.photos/seed/790/800/400"
+        "fonte": "CRO-BA",
+        "data": "16:45",
+        "url": "https://croba.org.br/rdc-no-1-002-2025-justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
+        "img": "https://picsum.photos/seed/788/800/400"
     },
     {
         "titulo": "Prefeitura de Amargosa abre concurso público com 60 vagas para professores; salários chegam a R",
         "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
         "fonte": "G1 Feira",
-        "data": "09:54",
+        "data": "16:46",
         "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2027/01/01/prefeitura-de-amargosa-abre-concurso-publico-com-vagas-para-professores.ghtml",
-        "img": "https://picsum.photos/seed/250/800/400"
+        "img": "https://picsum.photos/seed/525/800/400"
     },
     {
-        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
+        "titulo": "Casal denuncia tentativa de duplo homicídio e homofobia em Feira de Santana; uma das vítimas le",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "16:45",
+        "url": "https://www.acordacidade.com.br/policia/casal-denuncia-tentativa-de-duplo-homicidio-e-homofobia-em-feira-de-santana-uma-das-vitimas-levou-2-tiros-no-rosto/",
+        "img": "https://picsum.photos/seed/441/800/400"
+    },
+    {
+        "titulo": "CFO amplia prazo para cirurgiões-dentistas solicitarem habilitações em Sedação por experiência ",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "16:45",
+        "url": "https://website.cfo.org.br/cfo-amplia-prazo-para-cirurgioes-dentistas-solicitarem-habilitacoes-em-sedacao-por-experiencia-profissional/",
+        "img": "https://picsum.photos/seed/423/800/400"
+    },
+    {
+        "titulo": "São João da ABO-BA celebra tradição, alegria e união da classe odontológica",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "09:54",
-        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
-        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
-    },
-    {
-        "titulo": "Catador de latinhas é esfaqueado durante festa de Réveillon na Bahia",
-        "resumo": "Atualização via Radar Consuldente.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "G1 Feira",
-        "data": "09:54",
-        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2027/01/01/catador-de-latinhas-e-esfaqueado-durante-festa-de-reveillon-na-bahia.ghtml",
-        "img": "https://picsum.photos/seed/480/800/400"
+        "data": "16:45",
+        "url": "https://abo-ba.org.br/sao-joao-da-abo-ba-celebra-tradicao-alegria-e-uniao-da-classe-odontologica/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/2.png"
     },
     {
         "titulo": "Anuidade 2027 já está disponível para cirurgiões-dentistas e demais profissionais da Odontologi",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "CFO Federal",
-        "data": "09:54",
+        "data": "16:45",
         "url": "https://website.cfo.org.br/anuidade-2027-ja-esta-disponivel-para-cirurgioes-dentistas-e-demais-profissionais-da-odontologia/",
-        "img": "https://picsum.photos/seed/908/800/400"
+        "img": "https://picsum.photos/seed/468/800/400"
+    },
+    {
+        "titulo": "Reino Unido proíbe permanentemente venda de cigarros a nascidos desde 1º de janeiro de 2009",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "16:45",
+        "url": "https://www.jornalfolhadoestado.com/mundo/reino-unido-proibe-permanentemente-venda-de-cigarros-a-nascidos-desde-1o-de-janeiro-de-2009/",
+        "img": "https://picsum.photos/seed/948/800/400"
+    },
+    {
+        "titulo": "EUA e Israel retomam ataques ao Irã; ofensiva mata ao menos 23",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "16:45",
+        "url": "https://www.jornalfolhadoestado.com/mundo/eua-e-israel-retomam-ataques-ao-ira-ofensiva-mata-ao-menos-23/",
+        "img": "https://picsum.photos/seed/365/800/400"
+    },
+    {
+        "titulo": "RDC ANVISA N°1.002/2025 AGORA COM NORMA COMENTADA",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "16:45",
+        "url": "https://croba.org.br/rdc-anvisa-n1-002-2025-agora-com-norma-comentada/",
+        "img": "https://picsum.photos/seed/41/800/400"
+    },
+    {
+        "titulo": "Motociclista tem perna amputada após grave acidente na BA-411",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "16:45",
+        "url": "https://www.acordacidade.com.br/bahia/motociclista-tem-perna-amputada-apos-grave-acidente-na-ba-411/",
+        "img": "https://picsum.photos/seed/271/800/400"
+    },
+    {
+        "titulo": "Jerônimo lamenta morte do ex-deputado Jacó e decreta luto oficial de três dias",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "16:45",
+        "url": "https://www.acordacidade.com.br/dilton-e-feito/jeronimo-lamenta-morte-do-ex-deputado-jaco-e-decreta-luto-oficial-de-tres-dias/",
+        "img": "https://picsum.photos/seed/386/800/400"
+    },
+    {
+        "titulo": "Justiça Federal suspende exigências estruturais da RDC nº 1.002/2025 da Anvisa",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "16:45",
+        "url": "https://website.cfo.org.br/justica-federal-suspende-exigencias-estruturais-da-rdc-no-1-002-2025-da-anvisa/",
+        "img": "https://picsum.photos/seed/104/800/400"
+    },
+    {
+        "titulo": "ESCLARECIMENTO SOBRE A HARMONIZAÇÃO OROFACIAL",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "16:45",
+        "url": "https://website.cfo.org.br/esclarecimento-sobre-a-harmonizacao-orofacial/",
+        "img": "https://picsum.photos/seed/110/800/400"
+    },
+    {
+        "titulo": "Médica que morreu em desabamento no Réveillon em Salvador trabalhava no interior; veja o que se",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "16:45",
+        "url": "https://www.acordacidade.com.br/bahia/medica-que-morreu-em-desabamento-no-reveillon-em-salvador-trabalhava-no-interior-veja-o-que-se-sabe/",
+        "img": "https://picsum.photos/seed/26/800/400"
+    },
+    {
+        "titulo": "Barra, Amaralina e Pituba estão entre as praias impróprias para banho no primeiro fim de semana",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "16:45",
+        "url": "https://www.acordacidade.com.br/bahia/barra-amaralina-e-pituba-estao-entre-as-praias-improprias-para-banho-no-primeiro-fim-de-semana-de-2027/",
+        "img": "https://picsum.photos/seed/283/800/400"
+    },
+    {
+        "titulo": "ABO Bahia sedia Jornada Estadual sobre Hanseníase: “Conhecer e Cuidar, de Janeiro a Janeiro”",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "16:45",
+        "url": "https://abo-ba.org.br/abo-bahia-sedia-jornada-estadual-sobre-hanseniase-conhecer-e-cuidar-de-janeiro-a-janeiro/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2025/05/capas-abo-.png"
+    },
+    {
+        "titulo": "Major da Polícia Militar é encontrado morto em rodovia na Bahia",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Acorda Cidade",
+        "data": "16:45",
+        "url": "https://www.acordacidade.com.br/policia/major-da-policia-militar-e-encontrado-morto-em-rodovia-na-bahia/",
+        "img": "https://picsum.photos/seed/490/800/400"
+    },
+    {
+        "titulo": "São João ABO-BA: tradição, alegria e bons encontros.",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "16:45",
+        "url": "https://abo-ba.org.br/sao-joao-abo-ba-tradicao-alegria-e-bons-encontros/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-30-at-11.35.37.jpeg"
+    },
+    {
+        "titulo": "Homem é baleado no rosto após discussão com vizinho em Feira de Santana; Sedeso se manifesta",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "16:45",
+        "url": "https://www.jornalfolhadoestado.com/policia/homem-e-baleado-no-rosto-apos-discussao-com-vizinho-em-feira-de-santana-sedeso-se-manifesta/",
+        "img": "https://picsum.photos/seed/625/800/400"
+    },
+    {
+        "titulo": "Boca seca, refluxo e desgaste dentário: entenda os possíveis efeitos das canetas emagrecedoras ",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "16:45",
+        "url": "https://website.cfo.org.br/boca-seca-refluxo-e-desgaste-dentario-entenda-os-possiveis-efeitos-das-canetas-emagrecedoras-na-saude-bucal/",
+        "img": "https://picsum.photos/seed/19/800/400"
+    },
+    {
+        "titulo": "ABO-BA celebra mais um ano de conquistas e realizações",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "ABO-BA",
+        "data": "16:45",
+        "url": "https://abo-ba.org.br/abo-ba-celebra-mais-um-ano-de-conquistas-e-realizacoes/",
+        "img": "https://abo-ba.org.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-11.02.12.jpeg"
+    },
+    {
+        "titulo": "VÍDEO: idoso de 78 anos morre após ser atropelado por moto enquanto andava de bicicleta na Bahi",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "16:46",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2027/01/01/video-idoso-de-78-anos-morre-apos-ser-atropelado-por-moto-enquanto-andava-de-bicicleta-na-bahia.ghtml",
+        "img": "https://picsum.photos/seed/699/800/400"
+    },
+    {
+        "titulo": "Série de irregularidades, estrutura oxidada e mais: veja o que se sabe sobre acidente que matou",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "G1 Feira",
+        "data": "16:46",
+        "url": "https://g1.globo.com/ba/bahia/noticia/2027/01/02/o-que-se-sabe-sobre-acidente-que-matou-medica-durante-reveillon-em-bar-na-bahia.ghtml",
+        "img": "https://picsum.photos/seed/440/800/400"
     },
     {
         "titulo": "Café &#038; Prosa promove reflexão sobre autocuidado na ABO-BA",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "ODONTOLOGIA",
         "fonte": "ABO-BA",
-        "data": "09:54",
+        "data": "16:45",
         "url": "https://abo-ba.org.br/cafe-prosa-promove-reflexao-sobre-autocuidado-na-abo-ba/",
         "img": "https://abo-ba.org.br/wp-content/uploads/2025/07/1.png"
     },
     {
-        "titulo": "Águia Resgate captura jiboia de 1,5 metro que estava atacando gatos na zona rural de Coité",
-        "resumo": "Portal Oficial - Clique para ler mais.",
-        "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:54",
-        "url": "https://www.acordacidade.com.br/bahia/aguia-resgate-captura-jiboia-de-15-metro-que-estava-atacando-gatos-na-zona-rural-de-coite/",
-        "img": "https://picsum.photos/seed/101/800/400"
+        "titulo": "Nota de Pesar – Dr. João Adami",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "16:45",
+        "url": "https://croba.org.br/nota-de-pesar-dr-joao-adami/",
+        "img": "https://picsum.photos/seed/174/800/400"
     },
     {
-        "titulo": "EUA e Israel ampliam ataque contra o Irã; Trump divulga mapa com 159 locais atingidos",
-        "resumo": "Portal Oficial - Clique para ler mais.",
+        "titulo": "Homem é internado na UTI após ser baleado durante briga envolvendo estacionamento de moto na Ba",
+        "resumo": "Atualização via Radar Consuldente.",
         "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:54",
-        "url": "https://www.acordacidade.com.br/mundo/eua-e-israel-ampliam-ofensiva-contra-o-ira-trump-divulga-mapa-com-159-locais-atingidos/",
-        "img": "https://picsum.photos/seed/968/800/400"
+        "fonte": "G1 Feira",
+        "data": "16:46",
+        "url": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2027/01/02/homem-e-internado-apos-ser-baleado-durante-briga-na-bahia.ghtml",
+        "img": "https://picsum.photos/seed/81/800/400"
     },
     {
-        "titulo": "Professor de jiu-jítsu abre mão de título estadual para homenagear mestre que o formou",
+        "titulo": "Itabuna recebe edição do EBAT com foco na atualização de ASBs e TSBs sobre a RDC 1002/2025",
+        "resumo": "Atualização via Radar Consuldente.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CRO-BA",
+        "data": "16:45",
+        "url": "https://croba.org.br/itabuna-recebe-edicao-do-ebat-com-foco-na-atualizacao-de-asbs-e-tsbs-sobre-a-rdc-1002-2025/",
+        "img": "https://picsum.photos/seed/285/800/400"
+    },
+    {
+        "titulo": "Operação Verão tira 31 motos de circulação em Cabuçu",
         "resumo": "Portal Oficial - Clique para ler mais.",
         "cat": "FEIRA DE SANTANA",
-        "fonte": "Acorda Cidade",
-        "data": "09:54",
-        "url": "https://www.acordacidade.com.br/esportes/professor-de-jiu-jitsu-abre-mao-de-titulo-estadual-para-homenagear-mestre-que-o-formou/",
-        "img": "https://picsum.photos/seed/49/800/400"
+        "fonte": "Folha do Estado",
+        "data": "16:45",
+        "url": "https://www.jornalfolhadoestado.com/policia/operacao-verao-tira-31-motos-de-circulacao-em-cabucu/",
+        "img": "https://picsum.photos/seed/220/800/400"
+    },
+    {
+        "titulo": "Na primeira homilia do ano, Papa Leão XIV critica idolatria do poder e da tecnologia",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "FEIRA DE SANTANA",
+        "fonte": "Folha do Estado",
+        "data": "16:45",
+        "url": "https://www.jornalfolhadoestado.com/mundo/na-primeira-homilia-do-ano-papa-leao-xiv-critica-idolatria-do-poder-e-da-tecnologia/",
+        "img": "https://picsum.photos/seed/902/800/400"
+    },
+    {
+        "titulo": "STJ reconhece natureza hospitalar de cirurgias odontológicas para fins de tributação",
+        "resumo": "Portal Oficial - Clique para ler mais.",
+        "cat": "ODONTOLOGIA",
+        "fonte": "CFO Federal",
+        "data": "16:45",
+        "url": "https://website.cfo.org.br/stj-reconhece-natureza-hospitalar-de-cirurgias-odontologicas-para-fins-de-tributacao/",
+        "img": "https://picsum.photos/seed/776/800/400"
     }
 ]
